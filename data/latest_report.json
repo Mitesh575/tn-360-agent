@@ -1,42 +1,40 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "executive_tldr_en": [
-    "Major investments continue to flow into Tamil Nadu with several new MoUs signed across SIPCOT industrial parks in healthcare, solar energy, and manufacturing sectors.",
-    "Intense political slugfest unfolds over the Delimitation Bill and women's reservation, with DMK and opposition parties locking horns on parliamentary positions and federal rights.",
-    "Law and order issues hit the headlines as DMK MLA Vasantham Karthikeyan is arrested following allegations involving a female government official, triggering fierce opposition attacks.",
-    "The political landscape intensifies with heated prime-time debates regarding upcoming electoral alignments, TVK's strategic moves, and inter-party accusations."
+    "High-level political tensions escalate following the arrest of DMK MLA Vasantham Karthikeyan, with the opposition accusing the TVK ruling government of political vendetta and diversion tactics.",
+    "Debates intensify across legacy media and digital platforms regarding the Parliamentary Delimitation Bill, with opposing stances on state representation and federal rights.",
+    "Multiple high-value industrial investments and MoUs are signed under the leadership framework, including advanced medical equipment and solar manufacturing plants.",
+    "Controversies emerge concerning public school usage for political events and allegations of pre-determined procurement tenders criticized by the High Court."
   ],
   "executive_tldr_ta": [
-    "சுகாதாரத்துறை, சோலார் மற்றும் உற்பத்தித்துறைகளில் சிப்காட் பூங்காக்களில் புதிய புரிந்துணர்வு ஒப்பந்தங்களுடன் தமிழகத்திற்கு தொடர்ந்து முதலீடுகள் ஈர்க்கப்பட்டு வருகின்றன.",
-    "தொகுதி மறுவரையறை மசோதா மற்றும் மகளிர் இடஒதுக்கீடு குறித்து திமுக மற்றும் எதிர்க்கட்சிகளுக்கு இடையே நாடாளுமன்ற உரிமைகள் குறித்து கடும் அரசியல் மோதல் ஏற்பட்டுள்ளது.",
-    "பெண் அரசு அதிகாரி விவகாரம் தொடர்பான புகாரில் திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது செய்யப்பட்டுள்ளது அரசியல் அரங்கில் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது.",
-    "வரவிருக்கும் தேர்தல் கூட்டணிகள், தவெகவின் நகர்வுகள் மற்றும் கட்சிகளுக்கு இடையேயான பரஸ்பர குற்றச்சாட்டுகள் குறித்து பிரதான ஊடக விவாதங்கள் தீவிரமடைந்துள்ளன."
+    "திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது செய்யப்பட்டதைத் தொடர்ந்து அரசியல் மோதல்கள் தீவிரமடைந்துள்ளன; இது அரசியல் பழிவாங்கல் நடவடிக்கை மற்றும் திசைதிருப்பல் என்று எதிர்க்கட்சிகள் குற்றம் சாட்டுகின்றன.",
+    "நாடாளுமன்ற தொகுதி மறுவரையறை மசோதா குறித்து ஊடகங்களிலும் டிஜிட்டல் தளங்களிலும் விவாதங்கள் தீவிரம் அடைந்துள்ளன.",
+    "முதலமைச்சர் முன்னிலையில் மருத்துவ உபகரணங்கள் மற்றும் சோலார் உற்பத்தி ஆலைகள் உள்ளிட்ட பல முக்கிய முதலீட்டு புரிந்துணர்வு ஒப்பந்தங்கள் கையெழுத்தாகியுள்ளன.",
+    "அரசுப் பள்ளிகளை அரசியல் நிகழ்வுகளுக்குப் பயன்படுத்துவது குறித்தும், ஐகோர்ட்டின் டெண்டர் விமர்சனங்கள் குறித்தும் சர்ச்சைகள் எழுந்துள்ளன."
   ],
   "heated_assembly_moments": [
     {
-      "issue_en": "Arrest of DMK MLA Vasantham Karthikeyan and opposition uproar over governance and women safety",
-      "issue_ta": "திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது மற்றும் சட்டம்-ஒழுங்கு விவகாரம் குறித்த சட்டப்பேரவை அமளி",
-      "trigger_context": "The arrest of DMK MLA Vasantham Karthikeyan over allegations involving a female government official sparked intense confrontations inside and outside the assembly.",
+      "issue_en": "Arrest of DMK MLA Vasantham Karthikeyan and alleged diversion of public issues",
+      "issue_ta": "திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது மற்றும் பொதுப் பிரச்சினைகளை திசை திருப்புவது குறித்த விவாதம்",
+      "trigger_context": "Confrontation in the assembly over the sudden arrest of opposition-aligned legislators and law enforcement actions.",
       "parties_involved": [
         "DMK",
-        "AIADMK",
         "TVK"
       ],
       "key_speakers": [
-        "Edappadi Palaniswami",
         "Udhayanidhi Stalin",
-        "Kamaraj"
+        "Arun Raj"
       ],
-      "opposition_stance_en": "Opposition parties demanded immediate accountability, alleging deteriorating law and order and targeting the ruling dispensation.",
-      "government_reply_en": "Ruling party representatives defended the administration's prompt legal actions, dismissing opposition rhetoric as politically motivated diversion tactics.",
-      "outcome_en": "Speaker intervened / Walkout",
-      "details_ta": "பெண் அரசு அதிகாரியை மிரட்டிய வழக்கில் திமுக எம்.எல்.ஏ கைது செய்யப்பட்டது குறித்து சட்டமன்றத்தில் எதிர்க்கட்சிகள் கடும் அமளியில் ஈடுபட்டனர்.",
+      "opposition_stance_en": "Claimed that the arrest was a deliberate diversionary tactic by the ruling administration to mask governance failures.",
+      "government_reply_en": "Maintained that the law is taking its course and due legal procedures are being followed without political interference.",
+      "outcome_en": "Walkout / Suspended",
+      "details_ta": "திமுக எம்.எல்.ஏ கைது விவகாரம் மற்றும் அரசு மீது வைக்கப்படும் குற்றச்சாட்டுகள் குறித்து சட்டமன்றத்தில் காரசார விவாதம் நடைபெற்றது.",
       "intensity": "High",
       "media": {
         "media_type": "youtube_video",
         "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
-        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "TN Assembly Ruckus and Opposition Protests"
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "TN Assembly live coverage of legislative ruckus"
       }
     }
   ],
@@ -44,32 +42,32 @@
     {
       "leader_name": "M.K. Stalin",
       "party": "DMK",
-      "statement_headline_en": "Condemnation of political vendetta and defense of state economic policies",
-      "statement_headline_ta": "அப்பட்டமான பழிவாங்கல் நடவடிக்கை - முதல்வர் ஸ்டாலின் கண்டனம்",
-      "core_message_en": "Addressed ongoing political targeting and reiterated that Tamil Nadu's economic growth continues to outperform national averages.",
-      "core_message_ta": "மத்திய அரசின் அரசியல் பழிவாங்கல் நடவடிக்கைகளையும், தமிழ்நாட்டின் பொருளாதார வளர்ச்சி தேசிய சராசரியை விட அதிகமாக இருப்பதையும் சுட்டிக்காட்டினார்.",
-      "target_party_or_issue": "Central Government / Opposition Parties",
+      "statement_headline_en": "Condemnation of political vendetta and questioning silence on delimitation",
+      "statement_headline_ta": "அப்பட்டமான பழிவாங்கல் நடவடிக்கை மற்றும் தொகுதி மறுவரையறை மௌனம் குறித்த கண்டனம்",
+      "core_message_en": "Stalin criticized the ruling government's actions as blatant political vendetta and questioned the administration's stance on key national issues like delimitation.",
+      "core_message_ta": "இது அப்பட்டமான பழிவாங்கல் நடவடிக்கை என்றும், தொகுதி மறுவரையறை மற்றும் திருப்பரங்குன்றம் விவகாரங்களில் முதல்வர் எப்போது வாய் திறப்பார் என்றும் கேள்வி எழுப்பினார்.",
+      "target_party_or_issue": "TVK Governance & Delimitation",
       "source_tier": "Tier 5 (Direct Official Handle)",
       "media": {
-        "media_type": "photo",
+        "media_type": "poster",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "DMK Official Handle Statement"
+        "caption": "DMK official X post statement poster"
       }
     }
   ],
   "political_criticisms_and_rebuttals": [
     {
-      "accuser_leader_or_party": "Edappadi Palaniswami",
-      "targeted_leader_or_party": "Ruling Administration / DMK",
-      "core_criticism_en": "Criticized the handling of safety issues and demanded strict administrative accountability following recent controversies.",
-      "core_criticism_ta": "அரசின் சட்டம்-ஒழுங்கு மற்றும் பாதுகாப்பு சீர்குலைந்துள்ளதாக எடப்பாடி பழனிசாமி கண்டனம் தெரிவித்தார்.",
-      "rebuttal_or_defense_en": "Ruling ministers countered that the government takes immediate, unbiased legal action against any wrongdoer irrespective of party lines.",
-      "rebuttal_or_defense_ta": "சட்டத்தின் ஆட்சி நடக்கிறது என்றும், தவறு செய்தவர்கள் மீது கட்சி பாரபட்சமின்றி நடவடிக்கை எடுக்கப்படுகிறது என்றும் அரசு தரப்பு பதிலடி தந்தது.",
-      "political_significance": "Highlights the fierce narrative war over women's safety and administrative integrity ahead of elections.",
+      "accuser_leader_or_party": "TTV Dhinakaran",
+      "targeted_leader_or_party": "TVK Government",
+      "core_criticism_en": "Questioned whether government schools have been turned into reception centres for the ruling party.",
+      "core_criticism_ta": "அரசுப் பள்ளிகள் ஆளுங்கட்சியின் வரவேற்பறைகளாக (Reception Centre) மாறிவிட்டனவா என்று கேள்வி எழுப்பினார்.",
+      "rebuttal_or_defense_en": "Ruling party representatives defended school outreach programs as educational support initiatives.",
+      "rebuttal_or_defense_ta": "மாணவர்களுக்கான கல்வி உதவி வழங்கும் திட்டங்கள் முறையாகத் நடத்தப்படுவதாக ஆளுங்கட்சி தரப்பு விளக்கமளித்தது.",
+      "political_significance": "Highlights the growing friction over the use of public infrastructure for political or promotional activities.",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "Political Debate on Governance"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "TTV Dhinakaran criticizing government school events"
       }
     }
   ],
@@ -77,65 +75,80 @@
     {
       "show_name": "Ayutha Ezhuthu",
       "channel": "Thanthi TV",
-      "topic_en": "Delimitation Bill & Political Alignments: Betrayal of Tamil Nadu's Rights?",
-      "topic_ta": "தொகுதி மறுசீரமைப்பில் தமிழ்நாட்டிற்கு துரோகம் செய்தது யார்? தவெக vs திமுக விவாதம்",
+      "topic_en": "PM Modi's Tiruparankundram Visit: Spirituality or Politics?",
+      "topic_ta": "திருப்பரங்குன்றத்தில் மோடி: ஆன்மிகமா? அரசியலா?",
       "panelists_or_parties": [
-        "DMK Representatives",
-        "TVK Representatives",
-        "Political Analysts"
+        "BJP Spokespersons",
+        "DMK Reps",
+        "TVK Reps"
       ],
-      "clash_summary_en": "Intense debate focusing on the implications of the Delimitation Bill, parliamentary stands taken by various parties, and accusations of federal betrayal.",
-      "clash_summary_ta": "தொகுதி மறுவரையறை மசோதா மற்றும் நாடாளுமன்ற நிலைப்பாடுகள் குறித்து கட்சிகளுக்கு இடையே காரசாரமான விவாதம் நடைபெற்றது.",
+      "clash_summary_en": "Heated exchanges on whether high-profile religious visits ahead of elections constitute political campaigning or genuine spiritual journeys.",
+      "clash_summary_ta": "தேர்தல் காலத்தில் நடக்கும் ஆன்மிகப் பயணங்கள் அரசியல் உள்நோக்கம் கொண்டவையா என்பது குறித்து panelists இடையே காரசார விவாதம்.",
       "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
       "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
     }
   ],
   "mous_and_investments": [
     {
-      "company_or_investor": "Intuitive Surgical",
-      "sector": "Medical Devices",
-      "investment_amount_inr": "₹820 Crore",
-      "jobs_created": "High-tech manufacturing jobs",
-      "location_district": "SIPCOT Industrial Park",
+      "company_or_investor": "Vikram Solar Group",
+      "sector": "Renewable Energy Manufacturing",
+      "investment_amount_inr": "₹15,037 Crore",
+      "jobs_created": "High-capacity employment projected",
+      "location_district": "Tirunelveli",
       "status": "MoU Signed",
-      "details_en": "Intuitive Surgical signed an MoU for establishing an advanced medical equipment manufacturing facility at a SIPCOT park with an investment of ₹820 crore.",
-      "details_ta": "அமெரிக்காவின் இன்டியூட்டிவ் நிறுவனம் ரூ.820 கோடி முதலீட்டில் சிப்காட் பூங்காவில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "details_en": "Signing of MoU for setting up a massive solar manufacturing plant in Tirunelveli district in the presence of state leadership.",
+      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் சோலார் ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "MoU Signing Ceremony"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "MoU signing ceremony for solar manufacturing plant"
+      }
+    },
+    {
+      "company_or_investor": "Advanced Medical Equipment Manufacturer",
+      "sector": "Healthcare & Medical Devices",
+      "investment_amount_inr": "₹820 Crore",
+      "jobs_created": "Significant regional employment",
+      "location_district": "Tamil Nadu Industrial Park",
+      "status": "MoU Signed",
+      "details_en": "Agreement signed for setting up a state-of-the-art medical equipment manufacturing facility.",
+      "details_ta": "அதிநவீன மருத்துவ உபகரண ஆலை அமைக்க ரூ.820 கோடியில் புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Medical equipment plant MoU signing"
       }
     }
   ],
   "statewide_politics": [
     {
-      "party_or_leader": "Tamilaga Vettri Kazhagam (TVK)",
-      "topic_en": "TVK's organizational expansion and strategic positioning",
-      "topic_ta": "தவெகவின் அரசியல் நகர்வுகள் மற்றும் கூட்டணிக் கணக்குகள் குறித்த விவாதங்கள்",
-      "analysis_en": "Political analysts are closely tracking TVK's outreach programs, public stances on welfare schemes, and friction with established Dravidian parties.",
-      "analysis_ta": "தவெகவின் மக்கள் நலத்திட்ட நிலைப்பாடுகள் மற்றும் பிற கட்சிகளின் விமர்சனங்கள் மாநில அரசியலில் தீவிரமாக விவாதிக்கப்பட்டு வருகின்றன.",
+      "party_or_leader": "AIADMK",
+      "topic_en": "Preparation for upcoming general council and regional strategies",
+      "topic_ta": "அதிமுக பொதுக்குழு மற்றும் பிராந்திய வியூகங்கள் தயாரிப்பு",
+      "analysis_en": "AIADMK is ramping up organizational meetings and strategizing to reclaim constituencies like Ambasamudram while demanding immediate assembly sessions on delimitation.",
+      "analysis_ta": "அதிமுக தனது அமைப்பு ரீதியான கூட்டங்களை அதிகரித்து, அம்பாசமுத்திரம் போன்ற தொகுதிகளை மீண்டும் கைப்பற்ற வியூகங்களை வகுத்து வருகிறது.",
       "media": {
-        "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "TVK Party Symbol and Flag"
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "AIADMK party symbol and flag"
       }
     }
   ],
   "bills_and_governance": [
     {
-      "title_en": "Delimitation Bill & Women's Reservation Policy Framework",
-      "title_ta": "தொகுதி மறுவரையறை மசோதா மற்றும் மகளிர் இடஒதுக்கீடு சட்டக்கூறு",
-      "impact_en": "Sparks intense legislative and public debate regarding federal representation, demographic penalization, and state rights.",
-      "impact_ta": "மக்கள்தொகை அடிப்படையில் தொகுதி மறுசீரமைப்பு மற்றும் மாநில உரிமைகள் பாதுகாப்பு குறித்த விவாதங்களை தீவிரப்படுத்தியுள்ளது."
+      "title_en": "Parliamentary Delimitation Bill & Special Assembly Resolutions",
+      "title_ta": "நாடாளுமன்ற தொகுதி மறுவரையறை மசோதா மற்றும் சட்டமன்ற சிறப்பு கூட்டங்கள்",
+      "impact_en": "Triggered widespread debate and resolutions across southern states regarding potential loss of parliamentary representation and federal imbalance.",
+      "impact_ta": "நாடாளுமன்ற பிரதிநிதித்துவம் மற்றும் கூட்டாட்சி தத்துவத்திற்கு ஏற்படும் பாதிப்புகள் குறித்து பல்வேறு மாநிலங்களில் விவாதங்களை ஏற்படுத்தியுள்ளது."
     }
   ],
-  "raw_sources_count": 219,
+  "raw_sources_count": 220,
   "tier_distribution": {
-    "1": 26,
+    "1": 29,
     "2": 60,
     "3": 12,
     "4": 24,
-    "5": 89
+    "5": 87
   },
-  "generated_at": "2026-12-06T10:43:12.392263"
+  "generated_at": "2026-12-08T23:55:08.012066"
 }
