@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-11",
+  "executive_tldr_en": [
+    "Political tensions escalate in Tamil Nadu as opposition figures lock horns with the ruling administration over administrative appointments, alleged political interference in schools, and high-profile legal battles.",
+    "The Thiruparankundram temple-dargah controversy continues to dominate judicial and broadcast discourse, with Supreme Court submissions on official phone records drawing intense media scrutiny.",
+    "Economic and infrastructural milestones proceed concurrently, highlighted by major MoUs, educational partnerships, and governmental announcements regarding industrial housing and regional investments.",
+    "Digital investigative media and direct social media handles from major political parties report intensified sparring over administrative transparency, freedom of expression, and upcoming electoral strategies."
+  ],
+  "executive_tldr_ta": [
+    "நிர்வாக நியமனங்கள், பள்ளி வளாகங்களில் அரசியல் தலையீடு மற்றும் உயர் நீதிமன்ற வழக்குகள் தொடர்பாக எதிர்க்கட்சிகளுக்கும் ஆளுங்கட்சிக்கும் இடையே தமிழகத்தில் அரசியல் மோதல்கள் தீவிரமடைந்துள்ளன.",
+    "திருப்பரங்குன்றம் மலை உச்சி தர்கா மற்றும் தீபத் தூண் விவகாரம் தொடர்பான வழக்குகள் உச்ச நீதிமன்றத்தில் தீவிர விசாரணையில் உள்ளதால், ஊடகங்களின் கவனம் முழுவதும் இதன் மீது திரும்பியுள்ளது.",
+    "புதிய புரிந்துணர்வு ஒப்பந்தங்கள், கல்வி நிறுவனங்களின் வருகை மற்றும் தொழில்துறை மேம்பாட்டுத் திட்டங்கள் மூலம் மாநிலத்தின் பொருளாதார நடவடிக்கைகள் தொடர்ந்து வலுப்பெற்று வருகின்றன.",
+    "அரையாட்சி வெளிப்படைத்தன்மை, கருத்துச் சுதந்திரம் மற்றும் வரவிருக்கும் தேர்தல் வியூகங்கள் குறித்து டிஜிட்டல் மற்றும் சமூக வலைத்தளங்களில் தலைவர்கள் தீவிர விவாதங்களை முன்னெடுத்து வருகின்றனர்."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "DMK MLA Vasantham Karthikeyan's arrest and opposition protests in the Assembly",
+      "issue_ta": "திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது மற்றும் சட்டமன்ற அமளி",
+      "trigger_context": "The arrest of DMK MLA Vasantham Karthikeyan in connection with a case involving intimidation of a female government official sparked fierce confrontations on the floor.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "TVK"
+      ],
+      "key_speakers": [
+        "Udhayanidhi Stalin",
+        "Kamaraj"
+      ],
+      "opposition_stance_en": "The opposition criticized the ruling party for administrative high-handedness and defended police action against abusive conduct towards officials.",
+      "government_reply_en": "The opposition (acting as legislative critics) accused the government of vendetta politics and diversionary tactics surrounding local governance issues.",
+      "outcome_en": "Suspended / Walkout",
+      "details_ta": "பெண் அரசு அதிகாரியை இழிவாகப் பேசி மிரட்டிய வழக்கில் திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது செய்யப்பட்ட விவகாரம் தொடர்பாக சட்டமன்றத்தில் காரசாரமான விவாதங்கள் மற்றும் அமளிகள் நடைபெற்றன.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "TN Assembly Ruckus and Opposition Protests"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Condemnation of Political Vendetta Actions",
+      "statement_headline_ta": "அப்பட்டமான பழிவாங்கல் நடவடிக்கை - மு.க.ஸ்டாலின் கண்டனம்",
+      "core_message_en": "Targeted actions and arrests against opposition members are clear examples of political vendetta and misuse of state machinery.",
+      "core_message_ta": "எதிர்க்கட்சியினர் மீது மேற்கொள்ளப்படும் நடவடிக்கைகள் அப்பட்டமான பழிவாங்கல் மற்றும் அரசு இயந்திரத்தின் துஷ்பிரயோகம் ஆகும்.",
+      "target_party_or_issue": "Ruling Administration / Police Action",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK High Command Official Statement"
+      }
+    },
+    {
+      "leader_name": "Edappadi Palaniswami",
+      "party": "AIADMK",
+      "statement_headline_en": "Demand for Immediate Assembly Session on Delimitation",
+      "statement_headline_ta": "தொகுதி மறுவரையறை விவகாரம்: உடனடியாக சட்டமன்றத்தைக் கூட்ட வேண்டும் - எடப்பாடி பழனிசாமி",
+      "core_message_en": "The state government must convene the assembly immediately to discuss and pass resolutions against adverse constituency delimitation moves.",
+      "core_message_ta": "தொகுதி மறுவரையறை தொடர்பான சவால்களை எதிர்கொள்ள தமிழக அரசு உடனடியாக சிறப்புக் சட்டமன்றத்தைக் கூட்ட வேண்டும்.",
+      "target_party_or_issue": "Constituency Delimitation & State Rights",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "AIADMK Leader Statement Poster"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "TTV Dhinakaran (AMMK)",
+      "targeted_leader_or_party": "Ruling Administration (TVK/Government)",
+      "core_criticism_en": "Questioned whether government schools are being turned into reception centers for the ruling party.",
+      "core_criticism_ta": "அரசுப் பள்ளிகள் ஆளுங்கட்சியின் வரவேற்பறைகளாக (Reception Centre) மாற்றப்படுகிறதா என்று டிடிவி தினகரன் சாடினார்.",
+      "rebuttal_or_defense_en": "Minister Rajmohan and government representatives stated that strict monitoring committees have been established to prevent political events in school premises.",
+      "rebuttal_or_defense_ta": "பள்ளி வளாகங்களில் அரசியல் நிகழ்வுகளைத் தடுக்க கண்காணிப்பு குழு அமைக்கப்பட்டுள்ளது என அமைச்சர் ராஜ்மோகன் விளக்கம் அளித்தார்.",
+      "political_significance": "Highlights sensitivities surrounding political access and propaganda inside educational institutions.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Political debate over school premises usage"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Political alliances, friction points, and leadership positioning ahead of elections",
+      "topic_ta": "தேர்தல் நெருங்கும் வேளையில் அரசியல் கூட்டணிகளும் உரசல்களும்",
+      "panelists_or_parties": [
+        "Manickam Tagore",
+        "DMK Reps",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Intense debate over historical alliance dynamics, mutual accusations of betrayal, and floor strategies in the legislature.",
+      "clash_summary_ta": "கூட்டணி தர்மம், பரஸ்பர குற்றச்சாட்டுகள் மற்றும் சட்டமன்ற வியூகங்கள் குறித்து விவாத அரங்கில் காரசாரமான விவாதங்கள் நடந்தன.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Vikram Solar Group",
+      "sector": "Renewable Energy / Solar Manufacturing",
+      "investment_amount_inr": "₹15,037 Crore",
+      "jobs_created": "High employment projection",
+      "location_district": "Tirunelveli",
+      "status": "MoU Signed",
+      "details_en": "Agreement signed for setting up a major solar manufacturing plant in Tirunelveli district.",
+      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் சோலார் ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "Industrial MoU Signing Ceremony"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "BJP Tamil Nadu",
+      "topic_en": "Allegations regarding Hindu property and heritage protection",
+      "topic_ta": "ஹிந்து சொத்துகளையும் பாரம்பரியத்தையும் பாதுகாக்கத் தவறும் அரசு - பா.ஜ.க குற்றச்சாட்டு",
+      "analysis_en": "State BJP leadership stepped up criticism regarding temple administration, HR&CE department oversight, and legal disputes over traditional hill lamp lighting ceremonies.",
+      "analysis_ta": "கோயில் நிர்வாகம் மற்றும் பாரம்பரிய சொத்துக்களைப் பாதுகாப்பதில் அரசு தவறிவிட்டதாக தமிழக பாஜக தீவிர குற்றச்சாட்டுகளை முன்வைத்துள்ளது.",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "BJP Temple Rights Protest"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "School Premises Political Activity Monitoring Guidelines",
+      "title_ta": "பள்ளி வளாக அரசியல் நிகழ்வு கண்காணிப்பு வழிகாட்டுதல்கள்",
+      "impact_en": "Establishes monitoring committees to prevent political campaigns or meetings inside educational institution campuses across Tamil Nadu.",
+      "impact_ta": "தமிழகம் முழுவதும் உள்ள பள்ளி வளாகங்களில் அரசியல் நிகழ்வுகளைத் தடுக்க புதிய கண்காணிப்பு குழுக்கள் அமைக்கப்பட்டுள்ளன."
+    }
+  ],
+  "raw_sources_count": 222,
+  "tier_distribution": {
+    "1": 28,
+    "2": 60,
+    "3": 12,
+    "4": 24,
+    "5": 90
+  },
+  "generated_at": "2026-12-11T06:24:33.861350"
+}
