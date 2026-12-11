@@ -1,41 +1,41 @@
 {
   "date": "2026-12-11",
   "executive_tldr_en": [
-    "Political tensions escalate in Tamil Nadu as opposition figures lock horns with the ruling administration over administrative appointments, alleged political interference in schools, and high-profile legal battles.",
-    "The Thiruparankundram temple-dargah controversy continues to dominate judicial and broadcast discourse, with Supreme Court submissions on official phone records drawing intense media scrutiny.",
-    "Economic and infrastructural milestones proceed concurrently, highlighted by major MoUs, educational partnerships, and governmental announcements regarding industrial housing and regional investments.",
-    "Digital investigative media and direct social media handles from major political parties report intensified sparring over administrative transparency, freedom of expression, and upcoming electoral strategies."
+    "Tamil Nadu political landscape witnesses intense friction between the ruling administration and opposition parties over governance, administrative appointments, and constituency delimitation.",
+    "MK Stalin announces state-wide campaigns on parliamentary constituency delimitation for December 12 and 13 to highlight Tamil Nadu's demographic and federal achievements.",
+    "Sparks fly in the Assembly and public forums over alleged back-door appointments, with AIADMK and BJP launching sharp criticisms against the administration.",
+    "Major investments and educational MoUs continue to anchor economic discussions, even as political rhetoric heats up regarding state governance stability and policy actions."
   ],
   "executive_tldr_ta": [
-    "நிர்வாக நியமனங்கள், பள்ளி வளாகங்களில் அரசியல் தலையீடு மற்றும் உயர் நீதிமன்ற வழக்குகள் தொடர்பாக எதிர்க்கட்சிகளுக்கும் ஆளுங்கட்சிக்கும் இடையே தமிழகத்தில் அரசியல் மோதல்கள் தீவிரமடைந்துள்ளன.",
-    "திருப்பரங்குன்றம் மலை உச்சி தர்கா மற்றும் தீபத் தூண் விவகாரம் தொடர்பான வழக்குகள் உச்ச நீதிமன்றத்தில் தீவிர விசாரணையில் உள்ளதால், ஊடகங்களின் கவனம் முழுவதும் இதன் மீது திரும்பியுள்ளது.",
-    "புதிய புரிந்துணர்வு ஒப்பந்தங்கள், கல்வி நிறுவனங்களின் வருகை மற்றும் தொழில்துறை மேம்பாட்டுத் திட்டங்கள் மூலம் மாநிலத்தின் பொருளாதார நடவடிக்கைகள் தொடர்ந்து வலுப்பெற்று வருகின்றன.",
-    "அரையாட்சி வெளிப்படைத்தன்மை, கருத்துச் சுதந்திரம் மற்றும் வரவிருக்கும் தேர்தல் வியூகங்கள் குறித்து டிஜிட்டல் மற்றும் சமூக வலைத்தளங்களில் தலைவர்கள் தீவிர விவாதங்களை முன்னெடுத்து வருகின்றனர்."
+    "தமிழக அரசியல் களத்தில் ஆட்சி நிர்வாகம், மறைமுக நியமனங்கள் மற்றும் தொகுதி மறுவரையறை விவகாரங்கள் தொடர்பாக ஆளுங்கட்சிக்கும் எதிர்க்கட்சிகளுக்கும் இடையே তীব্র மோதல் போக்கு நிலவுகிறது.",
+    "மக்களவைத் தொகுதி மறுவரையறை விவகாரம் குறித்து டிசம்பர் 12 மற்றும் 13 தேதிகளில் தமிழகம் முழுவதும் திமுக சார்பில் பிரச்சார இயக்கம் நடத்தப்படும் என மு.க.ஸ்டாலின் அறிவித்துள்ளார்.",
+    "மறைமுக நியமனங்கள் மற்றும் பல்வேறு விவகாரங்கள் குறித்து அதிமுக மற்றும் பாஜக கட்சிகள் கடுமையான குற்றச்சாட்டுகளை முன்வைத்துள்ளன.",
+    "அரசியல் விவாதங்களுக்கு மத்தியில், புதிய முதலீடுகள் மற்றும் கல்வித்துறை சார்ந்த புரிந்துணர்வு ஒப்பந்தங்கள் தொடர்பான அறிவிப்புகளும் வெளியாகியுள்ளன."
   ],
   "heated_assembly_moments": [
     {
-      "issue_en": "DMK MLA Vasantham Karthikeyan's arrest and opposition protests in the Assembly",
-      "issue_ta": "திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது மற்றும் சட்டமன்ற அமளி",
-      "trigger_context": "The arrest of DMK MLA Vasantham Karthikeyan in connection with a case involving intimidation of a female government official sparked fierce confrontations on the floor.",
+      "issue_en": "Opposition uproar over alleged backdoor administrative appointments and governance transparency",
+      "issue_ta": "மறைமுக நியமனங்கள் மற்றும் ஆட்சி நிர்வாகம் குறித்த எதிர்க்கட்சிகளின் அமளி",
+      "trigger_context": "Discussions surrounding administrative posts and alleged proxy governance triggers heated exchanges between ruling party members and the opposition.",
       "parties_involved": [
         "DMK",
         "AIADMK",
-        "TVK"
+        "BJP"
       ],
       "key_speakers": [
         "Udhayanidhi Stalin",
         "Kamaraj"
       ],
-      "opposition_stance_en": "The opposition criticized the ruling party for administrative high-handedness and defended police action against abusive conduct towards officials.",
-      "government_reply_en": "The opposition (acting as legislative critics) accused the government of vendetta politics and diversionary tactics surrounding local governance issues.",
-      "outcome_en": "Suspended / Walkout",
-      "details_ta": "பெண் அரசு அதிகாரியை இழிவாகப் பேசி மிரட்டிய வழக்கில் திமுக எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது செய்யப்பட்ட விவகாரம் தொடர்பாக சட்டமன்றத்தில் காரசாரமான விவாதங்கள் மற்றும் அமளிகள் நடைபெற்றன.",
+      "opposition_stance_en": "The opposition demanded complete transparency, claiming that backdoor appointments and misgovernance are affecting public trust.",
+      "government_reply_en": "Ministers and ruling party representatives firmly denied the allegations, calling them baseless political stunts driven by frustration.",
+      "outcome_en": "Speaker intervened / Heated arguments and slogan shouting in the House",
+      "details_ta": "சட்டமன்றத்தில் அரசுப் பணிகள் மற்றும் நியமனங்கள் குறித்து எதிர்க்கட்சிகள் எழுப்பிய கேள்டிகளுக்கு ஆளுங்கட்சி தரப்பில் கடுமையான பதிலடி கொடுக்கப்பட்டது. இதனால் அவையில் காரசார விவாதம் ஏற்பட்டது.",
       "intensity": "High",
       "media": {
         "media_type": "youtube_video",
         "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
-        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "TN Assembly Ruckus and Opposition Protests"
+        "thumbnail_url": "https://img.youtube.com/vi/CBMiVEFVX3l/hqdefault.jpg",
+        "caption": "TN Assembly Ruckus and heated exchanges"
       }
     }
   ],
@@ -43,47 +43,46 @@
     {
       "leader_name": "M.K. Stalin",
       "party": "DMK",
-      "statement_headline_en": "Condemnation of Political Vendetta Actions",
-      "statement_headline_ta": "அப்பட்டமான பழிவாங்கல் நடவடிக்கை - மு.க.ஸ்டாலின் கண்டனம்",
-      "core_message_en": "Targeted actions and arrests against opposition members are clear examples of political vendetta and misuse of state machinery.",
-      "core_message_ta": "எதிர்க்கட்சியினர் மீது மேற்கொள்ளப்படும் நடவடிக்கைகள் அப்பட்டமான பழிவாங்கல் மற்றும் அரசு இயந்திரத்தின் துஷ்பிரயோகம் ஆகும்.",
-      "target_party_or_issue": "Ruling Administration / Police Action",
-      "source_tier": "Tier 5 (Direct Official Handle)",
-      "media": {
-        "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "DMK High Command Official Statement"
-      }
-    },
-    {
-      "leader_name": "Edappadi Palaniswami",
-      "party": "AIADMK",
-      "statement_headline_en": "Demand for Immediate Assembly Session on Delimitation",
-      "statement_headline_ta": "தொகுதி மறுவரையறை விவகாரம்: உடனடியாக சட்டமன்றத்தைக் கூட்ட வேண்டும் - எடப்பாடி பழனிசாமி",
-      "core_message_en": "The state government must convene the assembly immediately to discuss and pass resolutions against adverse constituency delimitation moves.",
-      "core_message_ta": "தொகுதி மறுவரையறை தொடர்பான சவால்களை எதிர்கொள்ள தமிழக அரசு உடனடியாக சிறப்புக் சட்டமன்றத்தைக் கூட்ட வேண்டும்.",
-      "target_party_or_issue": "Constituency Delimitation & State Rights",
+      "statement_headline_en": "State-wide Campaign on Parliamentary Delimitation announced for Dec 12 & 13",
+      "statement_headline_ta": "டிசம்பர் 12, 13-ல் தொகுதி மறுவரையறை குறித்து மாநிலம் முழுவதும் பிரச்சாரம் - மு.க.ஸ்டாலின் அறிவிப்பு",
+      "core_message_en": "Announced a massive public outreach program across Tamil Nadu on December 12 and 13 to highlight the state's achievements and defend its rights against adverse delimitation impacts.",
+      "core_message_ta": "தமிழ்நாடு பெற்ற வெற்றிகளை மக்களிடம் கொண்டு சேர்க்கும் வகையிலும், தொகுதி மறுவரையறை சிக்கல்கள் குறித்து விளக்கவுரை வழங்கும் வகையிலும் டிசம்பர் 12 மற்றும் 13 தேதிகளில் மாநிலம் முழுவதும் பிரச்சாரம் செய்யப்படும்.",
+      "target_party_or_issue": "Union Government / Delimitation Policy",
       "source_tier": "Tier 5 (Direct Official Handle)",
       "media": {
         "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
-        "caption": "AIADMK Leader Statement Poster"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK High Command Official Announcement Poster"
       }
     }
   ],
   "political_criticisms_and_rebuttals": [
     {
-      "accuser_leader_or_party": "TTV Dhinakaran (AMMK)",
-      "targeted_leader_or_party": "Ruling Administration (TVK/Government)",
-      "core_criticism_en": "Questioned whether government schools are being turned into reception centers for the ruling party.",
-      "core_criticism_ta": "அரசுப் பள்ளிகள் ஆளுங்கட்சியின் வரவேற்பறைகளாக (Reception Centre) மாற்றப்படுகிறதா என்று டிடிவி தினகரன் சாடினார்.",
-      "rebuttal_or_defense_en": "Minister Rajmohan and government representatives stated that strict monitoring committees have been established to prevent political events in school premises.",
-      "rebuttal_or_defense_ta": "பள்ளி வளாகங்களில் அரசியல் நிகழ்வுகளைத் தடுக்க கண்காணிப்பு குழு அமைக்கப்பட்டுள்ளது என அமைச்சர் ராஜ்மோகன் விளக்கம் அளித்தார்.",
-      "political_significance": "Highlights sensitivities surrounding political access and propaganda inside educational institutions.",
+      "accuser_leader_or_party": "Edappadi K. Palaniswami (AIADMK)",
+      "targeted_leader_or_party": "Ruling Administration",
+      "core_criticism_en": "Demanded an immediate convening of the Legislative Assembly to discuss the critical implications of constituency delimitation.",
+      "core_criticism_ta": "தொகுதி மறுவரையறை விவகாரம் குறித்து உடனடியாக சட்டமன்றத்தைக் கூட்ட வேண்டும் என எடப்பாடி பழனிசாமி கோரிக்கை.",
+      "rebuttal_or_defense_en": "Government representatives maintain that appropriate administrative steps and legislative resolutions will be taken at the right juncture.",
+      "rebuttal_or_defense_1_ta": "சரியான நேரத்தில் உரிய சட்டமன்ற நடவடிக்கைகள் எடுக்கப்படும் என அரசு தரப்பு விளக்கம் அளித்துள்ளது.",
+      "political_significance": "Highlights the united political anxiety in Tamil Nadu regarding parliamentary seat readjustment and federal representation.",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "Political debate over school premises usage"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "AIADMK General Secretary Edappadi K. Palaniswami"
+      }
+    },
+    {
+      "accuser_leader_or_party": "Nainar Nagenthiran (BJP)",
+      "targeted_leader_or_party": "State Government",
+      "core_criticism_en": "Critiqued the administration over alleged indirect appointments and the usage of public tax money for questionable recruitments.",
+      "core_criticism_ta": "மக்கள் வரிப்பணத்தில் மறைமுக நியமனங்கள் செய்யப்படுவதாக பாஜக தலைவர் நயினார் நாகேந்திரன் கண்டனம்.",
+      "rebuttal_or_defense_en": "Ruling ministers dismissed the charges as politically motivated fabrications intended to mislead the public.",
+      "rebuttal_or_defense_ta": "பொதுமக்களை திசைதிருப்பும் நோக்கில் எதிர்க்கட்சிகள் பொய்யான குற்றச்சாட்டுகளை முன்வைப்பதாக ஆளுங்கட்சியினர் மறுப்பு.",
+      "political_significance": "Intensifies the opposition's narrative on transparency and administrative probity.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "BJP criticism on administrative appointments"
       }
     }
   ],
@@ -91,65 +90,65 @@
     {
       "show_name": "Ayutha Ezhuthu",
       "channel": "Thanthi TV",
-      "topic_en": "Political alliances, friction points, and leadership positioning ahead of elections",
-      "topic_ta": "தேர்தல் நெருங்கும் வேளையில் அரசியல் கூட்டணிகளும் உரசல்களும்",
+      "topic_en": "Wildlife movement vs Urban planning: The Vandalur Tiger debate",
+      "topic_ta": "வண்டலூர் புலி விவகாரம் மற்றும் வனவிலங்கு பாதுகாப்பு சவால்கள் குறித்த விவாதம்",
       "panelists_or_parties": [
-        "Manickam Tagore",
-        "DMK Reps",
-        "Political Analysts"
+        "Political Representatives",
+        "Environmentalists",
+        "Media Analysts"
       ],
-      "clash_summary_en": "Intense debate over historical alliance dynamics, mutual accusations of betrayal, and floor strategies in the legislature.",
-      "clash_summary_ta": "கூட்டணி தர்மம், பரஸ்பர குற்றச்சாட்டுகள் மற்றும் சட்டமன்ற வியூகங்கள் குறித்து விவாத அரங்கில் காரசாரமான விவாதங்கள் நடந்தன.",
+      "clash_summary_en": "Panelists debated the administrative preparedness and wildlife tracking mechanisms following recent wildlife sightings near urban fringes.",
+      "clash_summary_ta": "நகரப் பகுதிக்கு அருகில் உள்ள வனவிலங்கு நடமாட்டம் மற்றும் நிர்வாகத்தின் பாதுகாப்பு நடவடிக்கைகள் குறித்து விவாதிக்கப்பட்டது.",
       "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
       "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
     }
   ],
   "mous_and_investments": [
     {
-      "company_or_investor": "Vikram Solar Group",
-      "sector": "Renewable Energy / Solar Manufacturing",
-      "investment_amount_inr": "₹15,037 Crore",
-      "jobs_created": "High employment projection",
-      "location_district": "Tirunelveli",
+      "company_or_investor": "National University of Singapore (NUS) & Government of Tamil Nadu",
+      "sector": "Higher Education & Research",
+      "investment_amount_inr": "Strategic MoU",
+      "jobs_created": "Capacity Building & Academic Exchange",
+      "location_district": "Chennai / State-wide",
       "status": "MoU Signed",
-      "details_en": "Agreement signed for setting up a major solar manufacturing plant in Tirunelveli district.",
-      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் சோலார் ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "details_en": "Memorandum of Understanding signed between the Government of Tamil Nadu and the National University of Singapore to enhance academic and administrative capabilities.",
+      "details_ta": "கல்வி மற்றும் ஆராய்ச்சித் துறைகளை மேம்படுத்தும் நோக்கில் சிங்கப்பூர் தேசியப் பல்கலைக்கழகத்துடன் தமிழக அரசு புரிந்துணர்வு ஒப்பந்தம் மேற்கொண்டது.",
       "media": {
         "media_type": "photo",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "Industrial MoU Signing Ceremony"
+        "caption": "MoU signing between TN Government and National University of Singapore"
       }
     }
   ],
   "statewide_politics": [
     {
-      "party_or_leader": "BJP Tamil Nadu",
-      "topic_en": "Allegations regarding Hindu property and heritage protection",
-      "topic_ta": "ஹிந்து சொத்துகளையும் பாரம்பரியத்தையும் பாதுகாக்கத் தவறும் அரசு - பா.ஜ.க குற்றச்சாட்டு",
-      "analysis_en": "State BJP leadership stepped up criticism regarding temple administration, HR&CE department oversight, and legal disputes over traditional hill lamp lighting ceremonies.",
-      "analysis_ta": "கோயில் நிர்வாகம் மற்றும் பாரம்பரிய சொத்துக்களைப் பாதுகாப்பதில் அரசு தவறிவிட்டதாக தமிழக பாஜக தீவிர குற்றச்சாட்டுகளை முன்வைத்துள்ளது.",
+      "party_or_leader": "DMK High Command",
+      "topic_en": "Mobilization for Delimitation Campaign",
+      "topic_ta": "தொகுதி மறுவரையறைக்கு எதிராக மாநிலம் தழுவிய பிரச்சார இயக்கம்",
+      "analysis_en": "The ruling party is taking the delimitation narrative directly to the public to unify regional sentiment against potential loss of parliamentary representation.",
+      "analysis_ta": "மக்களவைத் தொகுதி மறுவரையறை விவகாரத்தில் தமிழகத்தின் உரிமைகளை நிலைநாட்டவும், பொதுமக்களிடையே விழிப்புணர்வை ஏற்படுத்தவும் திமுக தீவிரம் காட்டி வருகிறது.",
       "media": {
         "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "BJP Temple Rights Protest"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK statewide campaign announcement poster"
       }
     }
   ],
   "bills_and_governance": [
     {
-      "title_en": "School Premises Political Activity Monitoring Guidelines",
-      "title_ta": "பள்ளி வளாக அரசியல் நிகழ்வு கண்காணிப்பு வழிகாட்டுதல்கள்",
-      "impact_en": "Establishes monitoring committees to prevent political campaigns or meetings inside educational institution campuses across Tamil Nadu.",
-      "impact_ta": "தமிழகம் முழுவதும் உள்ள பள்ளி வளாகங்களில் அரசியல் நிகழ்வுகளைத் தடுக்க புதிய கண்காணிப்பு குழுக்கள் அமைக்கப்பட்டுள்ளன."
+      "title_en": "Delimitation Awareness and Federal Rights Resolution Framework",
+      "title_ta": "தொகுதி மறுவரையறை மற்றும் மாநில உரிமைகள் பாதுகாப்பு விழிப்புணர்வு",
+      "impact_en": "Aims to consolidate regional political consensus against any reduction in parliamentary seats due to population-based delimitation criteria.",
+      "impact_ta": "மக்கள்தொகை அடிப்படையிலான தொகுதி மறுவரையறையால் தமிழகத்திற்கு ஏற்படக்கூடிய பிரதிநிதித்துவ இழப்பைத் தடுத்து மாநில உரிமைகளைப் பாதுகாப்பது."
     }
   ],
-  "raw_sources_count": 222,
+  "raw_sources_count": 224,
   "tier_distribution": {
     "1": 28,
     "2": 60,
     "3": 12,
     "4": 24,
-    "5": 90
+    "5": 92
   },
-  "generated_at": "2026-12-11T06:24:33.861350"
+  "generated_at": "2026-12-11T18:32:50.996374"
 }
