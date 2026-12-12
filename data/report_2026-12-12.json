@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-12",
+  "executive_tldr_en": [
+    "Tamil Nadu Legislative Assembly witnessed stormy sessions with opposition parties staging protests and the Speaker issuing strict warnings against airing expunged remarks.",
+    "Major political crossfire intensified around the upcoming constituency delimitation (#Delimitation) protests called by DMK, with fierce exchanges between DMK and opposition figures.",
+    "Investigative reports and social media handles highlighted controversies surrounding administrative appointments, governance pace, and high-profile arrests like DMK MLA Vasantham Karthikeyan.",
+    "Industrial development continued with strategic MoUs and official updates, highlighting economic metrics across regions."
+  ],
+  "executive_tldr_ta": [
+    "தமிழ்நாடு சட்டமன்றத்தில் காரசார விவாதங்கள் மற்றும் எதிர்க்கட்சிகளின் வெளிநடப்பு நிகழ்ந்த நிலையில், குறிப்பில் நீக்கப்பட்ட காட்சிகளை ஒளிபரப்பினால் கடும் நடவடிக்கை எடுக்கப்படும் என சபாநாயகர் எச்சரித்தார்.",
+    "மக்களவைத் தொகுதி மறுவரையறை (#Delimitation) விவகாரம் மற்றும் திமுகவின் ஆர்ப்பாட்ட அறிவிப்பு குறித்து அரசியல் கட்சிகளிடையே கடும் வாக்குவாதம் நிலவியது.",
+    "நிர்வாக நியமனங்கள், எதிர்க்கட்சிகளின் குற்றச்சாட்டுகள் மற்றும் தி.மு.க எம்.எல்.ஏ வசந்தம் கார்த்திகேயன் கைது போன்ற விவகாரங்கள் ஊடகங்களில் விவாதிக்கப்பட்டன.",
+    "மாநிலத்தின் பல்வேறு தொழிற்துறை முதலீடுகள் மற்றும் புரிந்துணர்வு ஒப்பந்தங்கள் குறித்த அதிகாரப்பூர்வ அறிவிப்புகள் வெளியாகின."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Assembly Ruckus over Opposition Protests and Expunged Remarks",
+      "issue_ta": "எதிர்க்கட்சி அமளி மற்றும் சட்டமன்றத்தில் நீக்கப்பட்ட குறிப்புகள் விவகாரம்",
+      "trigger_context": "Heated exchanges between ruling and opposition benches led to slogans, floor protests, and warnings from the Speaker regarding unrecorded remarks.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "Ruling Benches"
+      ],
+      "key_speakers": [
+        "Speaker Prabhakaran",
+        "Udhayanidhi Stalin",
+        "Kamaraj"
+      ],
+      "opposition_stance_en": "Demanded accountability on governance issues and protested alleged bias.",
+      "government_reply_en": "Defended administrative actions and emphasized adherence to legislative decorum and rules.",
+      "outcome_en": "Speaker intervened / Warnings issued",
+      "details_ta": "சட்டமன்றத்தில் காரசார விவாதத்தின் போது, குறிப்பில் இருந்து நீக்கப்பட்ட காட்சிகளை ஊடகங்கள் ஒளிபரப்பக் கூடாது என்றும் மீறினால் கடும் நடவடிக்கை எடுக்கப்படும் என்றும் சபாநாயகர் பிரபாகர் எச்சரித்தார்.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "TN Assembly Ruckus and Speaker Warning"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Call for Statewide Protests on Constituency Delimitation",
+      "statement_headline_ta": "தொகுதி மறுவரையறையை எதிர்த்து மாநிலம் முழுவதும் போராட்டம் - மு.க.ஸ்டாலின் அறிவிப்பு",
+      "core_message_en": "Announced statewide protests on December 12 and 13 to highlight the dangers of parliamentary constituency delimitation to Tamil Nadu's representation.",
+      "core_message_ta": "தொகுதி மறுவரையறை விவகாரத்தில் தமிழகத்தின் உரிமைகளை மீட்டெடுக்க டிசம்பர் 12 மற்றும் 13-ஆம் தேதிகளில் மாநிலம் முழுவதும் மக்களிடம் செல்வோம் என மு.க.ஸ்டாலின் அறிவித்தார்.",
+      "target_party_or_issue": "Union Government / Delimitation Policy",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK High Command Official Delimitation Campaign Poster"
+      }
+    },
+    {
+      "leader_name": "Edappadi K. Palaniswami",
+      "party": "AIADMK",
+      "statement_headline_en": "Demand for Immediate Assembly Session on Delimitation",
+      "statement_headline_ta": "தொகுதி மறுவரையறை குறித்து உடனடியாக சட்டமன்றத்தைக் கூட்ட வேண்டும் - எடப்பாடி பழனிசாமி",
+      "core_message_en": "Demanded that the state government convene an immediate special assembly session to pass resolutions against adverse delimitation impacts.",
+      "core_message_ta": "தொகுதி மறுவரையறை பாதிப்புகள் குறித்து விவாதிக்க தமிழக அரசு உடனடியாக சட்டமன்றக் கூட்டத்தைக் கூட்ட வேண்டும் என எடப்பாடி பழனிசாமி வலியுறுத்தினார்.",
+      "target_party_or_issue": "State Government / Delimitation",
+      "source_tier": "Tier 4 / Tier 5",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "AIADMK General Secretary Edappadi Palaniswami Statement"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "T.R. Baalu / DMK Ministers",
+      "targeted_leader_or_party": "Opposition parties / Critics",
+      "core_criticism_en": "Criticized opposition for spreading misinformation and deflecting attention from core developmental achievements.",
+      "core_criticism_ta": "திமுக அரசு மீது எதிர்க்கட்சிகள் தொடர்ச்சியாக பொய்யான குற்றச்சாட்டுகளை முன்வைத்து திசைதிருப்ப முயல்வதாகக் கண்டனம்.",
+      "rebuttal_or_defense_en": "Highlighted robust economic growth statistics exceeding national averages and successful welfare implementation.",
+      "rebuttal_or_defense_ta": "தேசிய சராசரியை விட தமிழ்நாட்டின் பொருளாதார வளர்ச்சி உயர்வாக உள்ளதை எடுத்துரைத்து அமைச்சர்கள் பதிலடி கொடுத்தனர்.",
+      "political_significance": "Core narrative battle over economic stewardship and administrative efficiency.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK Ministers Responding to Criticisms"
+      }
+    },
+    {
+      "accuser_leader_or_party": "AIADMK & BJP Leaders",
+      "targeted_leader_or_party": "DMK Government",
+      "core_criticism_en": "Alleged administrative lapses, indirect political appointments, and failure to protect public interests.",
+      "core_criticism_ta": "மக்கள் வரிப்பணத்தில் மறைமுக நியமனங்கள் மற்றும் நிர்வாகச் சீர்கேடுகள் நடப்பதாக அதிமுக மற்றும் பாஜக கண்டனம்.",
+      "rebuttal_or_defense_en": "Maintained that all recruitment and administrative actions strictly follow transparent, legal procedures.",
+      "rebuttal_or_defense_ta": "அரசு நிர்வாகம் முழுமையான வெளிப்படைத்தன்மையுடனும் சட்ட விதிகளின்படியும் செயல்படுவதாக அரசு தரப்பு விளக்கம்.",
+      "political_significance": "Key friction points ahead of electoral preparations.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "Opposition Leaders Press Meet"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Thirupparankundram Temple Issue and Legal Developments",
+      "topic_ta": "திருப்பரங்குன்றம் கோயில் விவகாரம் மற்றும் உச்சநீதிமன்ற உத்தரவுகள் குறித்த விவாதம்",
+      "panelists_or_parties": [
+        "Political Representatives",
+        "Legal Experts"
+      ],
+      "clash_summary_en": "Intense debate over heritage site access, committee formations, and religious harmony protocols.",
+      "clash_summary_ta": "திருப்பரங்குன்றம் மலைப் பகுதி மற்றும் தர்கா விவகாரங்களில் நிலவும் சட்ட சிக்கல்கள் குறித்தும் நீதிமன்ற உத்தரவுகள் குறித்தும் விவாதிக்கப்பட்டது.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png"
+    },
+    {
+      "show_name": "Nerkonda Paarvai",
+      "channel": "Puthiyathalaimurai TV",
+      "topic_en": "Political Alliances and Legislative Strategies for 2026",
+      "topic_ta": "2026 அரசியல் கூட்டணிகள் மற்றும் சட்டமன்ற உத்திகள் குறித்த விவாதம்",
+      "panelists_or_parties": [
+        "Spokespersons from DMK, AIADMK, BJP, and Analysts"
+      ],
+      "clash_summary_en": "Debate on shifting political equations, third-front dynamics, and core electoral agendas.",
+      "clash_summary_ta": "எதிர்வரும் தேர்தல்களை ஒட்டிய அரசியல் கூட்டணிகள் மற்றும் கட்சிகளின் வியூகங்கள் குறித்து காரசாரமான விவாதம்.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Vikram Solar Group",
+      "sector": "Renewable Energy Manufacturing",
+      "investment_amount_inr": "₹15,037 Crore",
+      "jobs_created": "2,600 Projected Employment",
+      "location_district": "Tirunelveli",
+      "status": "MoU Signed",
+      "details_en": "High-capacity solar manufacturing facility MoU signed to boost green energy infrastructure in southern Tamil Nadu.",
+      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் அதிநவீன சோலார் ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MoU Signing Ceremony for Tirunelveli Solar Plant"
+      }
+    },
+    {
+      "company_or_investor": "Medical Equipment Manufacturing Unit",
+      "sector": "Healthcare & MedTech",
+      "investment_amount_inr": "₹820 Crore",
+      "jobs_created": "1,200 Projected Employment",
+      "location_district": "SIPCOT Industrial Park",
+      "status": "MoU Signed",
+      "details_en": "Advanced medical equipment manufacturing plant agreement to strengthen state MedTech capabilities.",
+      "details_ta": "ரூ.820 கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் தயாரிப்பு ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் மேற்கொள்ளப்பட்டது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MedTech MoU Signing"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "DMK",
+      "topic_en": "Statewide Awareness Campaign on Constituency Delimitation",
+      "topic_ta": "தொகுதி மறுவரையறை விவகாரம் குறித்து மாநிலம் முழுவதும் விழிப்புணர்வு இயக்கம்",
+      "analysis_en": "DMK has mobilized grassroot cadres for December 12-13 protests to position the party as the chief defender of southern representation against perceived central imbalances.",
+      "analysis_ta": "தென் மாநிலங்களின் நாடாளுமன்ற பிரதிநிதித்துவத்தைப் பாதிக்கும் தொகுதி மறுவரையறைக்கு எதிராக திமுக தீவிர பொதுமக்களின் ஆதரவைத் திரட்டும் முயற்சியில் இறங்கியுள்ளது.",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK Delimitation Campaign Graphic"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Legislative Assembly Broadcasting and Record Regulations",
+      "title_ta": "சட்டமன்ற ஒளிபரப்பு மற்றும் குறிப்பேடு ஒழுங்குமுறை விதிகள்",
+      "impact_en": "Ensures strict adherence to assembly recording protocols, prohibiting unauthorized broadcast of expunged remarks to maintain legislative dignity.",
+      "impact_en_ta": "சட்டமன்றத்தில் நீக்கப்பட்ட குறிப்புகளை ஒளிபரப்புவதைத் தடுத்து, அவை நடவடிக்கைகளின் மாண்பைக் காக்கும் நோக்கில் கெடுபிடிகள் கடுமையாக்கப்பட்டுள்ளன.",
+      "impact_ta": "சட்டமன்றத்தில் குறிப்பில் நீக்கப்பட்ட காட்சிகளை ஒளிபரப்புவதைத் தடுத்து, அவை நடவடிக்கைகளின் மாண்பைக் காக்கும் நோக்கில் கெடுபிடிகள் கடுமையாக்கப்பட்டுள்ளன."
+    }
+  ],
+  "raw_sources_count": 226,
+  "tier_distribution": {
+    "1": 28,
+    "2": 60,
+    "3": 13,
+    "4": 24,
+    "5": 93
+  },
+  "generated_at": "2026-12-12T06:21:56.771959"
+}
