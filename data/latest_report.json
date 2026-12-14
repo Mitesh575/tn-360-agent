@@ -1,41 +1,40 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "executive_tldr_en": [
-    "Political tensions escalate in Tamil Nadu as accusations fly between the ruling administration, AIADMK, and TVK regarding administrative appointments and alleged governance hurdles.",
-    "Major investments continue to flow into Tamil Nadu, highlighted by recent industrial agreements and manufacturing plant announcements in Oragadam and other districts.",
-    "Debates around constituency delimitation (Delimitation) and legislative sessions dominate political discourse, with opposition parties demanding immediate legislative intervention.",
-    "Cultural and political crossovers make headlines as leaders across the spectrum extend warm birthday greetings to Superstar Rajinikanth while addressing persistent speculation regarding political entry."
+    "The Tamil Nadu government modified land-use procedures, dropping the requirement for prior Collector concurrence to convert agricultural land for non-agricultural purposes.",
+    "A major political row erupted between the DMK and Congress after Rahul Gandhi termed DMK's stance on the delimitation Bill the 'biggest betrayal' of Tamils, prompting CM M.K. Stalin to retort sharply.",
+    "The Madras High Court dismissed election petitions challenging the victory of TVK and DMK MLAs in Tiruvallur and Villupuram constituencies respectively.",
+    "Concerns persist regarding TASMAC outlets overcharging customers and resisting UPI payments, even as officials promise strict action against malpractices."
   ],
   "executive_tldr_ta": [
-    "நிர்வாக நியமனங்கள் மற்றும் நிர்வாகச் சிக்கல்கள் குறித்த குற்றச்சாட்டுகளால் தமிழக அரசியலில் ஆளுங்கட்சி, அதிமுக மற்றும் தவெக இடையே மோதல் போக்கு தீவிரமடைந்துள்ளது.",
-    "ஒரகடம் மற்றும் பிற மாவட்டங்களில் புதிய தொழிலக உற்பத்தி ஆலைகள் மற்றும் புரிந்துணர்வு ஒப்பந்தங்கள் மூலம் தமிழகத்திற்குத் தொடர்ந்து முதலீடுகள் ஈர்க்கப்பட்டு வருகின்றன.",
-    "தொகுதி மறுவரையறை மற்றும் சட்டமன்றக் கூட்டத்தொடர் குறித்த விவாதங்கள் அரசியல் களத்தில் தீவிரமடைந்துள்ள நிலையில், எதிர்க்கட்சிகள் உடனடியாக சட்டமன்றத்தைக் கூட்ட வலியுறுத்தியுள்ளன.",
-    "திரைத்துறையைத் தாண்டி அரசியல் ரீதியாகவும் பேசப்படும் சூப்பர் ஸ்டார் ரஜினிகாந்த்தின் பிறந்தநாளுக்கு பல்வேறு கட்சித் தலைவர்கள் வாழ்த்து தெரிவித்துள்ளனர்."
+    "விவசாய நிலங்களை விவசாயம் அல்லாத பிற பயன்பாடுகளுக்கு மாற்றுவதற்கான நடைமுறைகளை தமிழக அரசு மாற்றியமைத்துள்ளது; மாவட்ட ஆட்சியரின் முன்னனுமதி பெற வேண்டிய நடைமுறை கைவிடப்பட்டுள்ளது.",
+    "மக்களவைத் தொகுதி சீரமைப்பு மசோதாவை திமுக ஆதரிப்பது தமிழர்களுக்கு இழைக்கப்பட்ட 'மிகப்பெரிய துரோகம்' என்று ராகுல் காந்தி கூறிய குற்றச்சாட்டுக்கு முதல்வர் மு.க.ஸ்டாலின் பதிலடி கொடுத்துள்ளார்.",
+    "திருவள்ளூர் மற்றும் விழுப்புரம் தொகுதிகளில் வெற்றிபெற்ற தவெக மற்றும் திமுக எம்.எல்.ஏக்களின் வெற்றியை எதிர்த்து தாக்கல் செய்யப்பட்ட தேர்தல் வழக்குகளை சென்னை உயர் நீதிமன்றம் தள்ளுபடி செய்தது.",
+    "டாஸ்மாக் கடைகளில் தொடர்ந்து கூடுதல் கட்டணம் வசூலிக்கப்படுவதும், யுபிஐ கட்டண முறையை ஊழியர்கள் மறுப்பதும் குறித்த புகார்கள் எழுந்துள்ள நிலையில், கடுமையான நடவடிக்கை எடுக்கப்படும் என அதிகாரிகள் தெரிவித்துள்ளனர்."
   ],
   "heated_assembly_moments": [
     {
-      "issue_en": "Assembly Ruckus over Administrative Stagnation and Floor Protests",
-      "issue_ta": "நிர்வாகத் தேக்கம் மற்றும் சட்டப்பேரவை அமளி தொடர்பான விவாதம்",
-      "trigger_context": "Heated exchanges in the assembly regarding governance challenges and administrative measures.",
+      "issue_en": "Delimitation Bill and Alliance Tensions",
+      "issue_ta": "தொகுதி சீரமைப்பு மசோதா மற்றும் கூட்டணி உரசல்",
+      "trigger_context": "Rahul Gandhi's published article attacking DMK's stance on the delimitation Bill as a betrayal of Tamils.",
       "parties_involved": [
         "DMK",
-        "AIADMK",
-        "TVK"
+        "Congress"
       ],
       "key_speakers": [
-        "Udhayanidhi Stalin",
-        "Kamaraj"
+        "M.K. Stalin",
+        "Rahul Gandhi"
       ],
-      "opposition_stance_en": "Opposition criticized the ruling party for administrative failures and alleged mismanagement.",
-      "government_reply_en": "Treasury benches defended the government's developmental record and dismissed opposition claims as politically motivated.",
-      "outcome_en": "Speaker intervened / Protests on floor",
-      "details_ta": "சட்டமன்றத்தில் எதிர்க்கட்சிகளின் அமளி மற்றும் அமைச்சர்களின் பதிலடிகளால் காரசாரமான விவாதம் நடைபெற்றது.",
+      "opposition_stance_en": "Congress high command claimed supporting the delimitation framework enables an RSS-BJP conspiracy to undermine Southern representation and steal the electoral system.",
+      "government_reply_en": "CM M.K. Stalin hit back fiercely, dismissing the remarks and criticizing the claims as a recycled, scratched record.",
+      "outcome_en": "Public verbal sparring via print media and statements; heightened political friction.",
+      "details_ta": "மக்களவைத் தொகுதி சீரமைப்பு மசோதா விவகாரத்தில் திமுகவின் நிலைப்பாட்டை ராகுல் காந்தி கடுமையாக விமர்சித்ததை அடுத்து, முதல்வர் ஸ்டாலின் அதற்கு உடனடியாக பதிலடி கொடுத்துள்ளார்.",
       "intensity": "High",
       "media": {
-        "media_type": "youtube_video",
-        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
-        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "TN Assembly Ruckus and Floor Slogans"
+        "media_type": "photo",
+        "url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "thumbnail_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "caption": "Rahul Gandhi and M.K. Stalin political exchange regarding delimitation"
       }
     }
   ],
@@ -43,97 +42,82 @@
     {
       "leader_name": "M.K. Stalin",
       "party": "DMK",
-      "statement_headline_en": "Superstar Rajinikanth Birthday Greetings",
-      "statement_headline_ta": "சூப்பர்ஸ்டார் ரஜினிகாந்த் பிறந்தநாள் வாழ்த்துகள்",
-      "core_message_en": "Praised Rajinikanth's dedication, passion for art, and long-standing charisma on his birthday.",
-      "core_message_ta": "சூப்பர்ஸ்டார் ரஜினிகாந்த்தின் கலை மீதான ஈடுபாட்டையும் அர்ப்பணிப்பையும் பாராட்டி வாழ்த்து தெரிவித்தார்.",
-      "target_party_or_issue": "Superstar Rajinikanth",
+      "statement_headline_en": "Stalin hits back at Rahul Gandhi over Delimitation Bill criticism",
+      "statement_headline_ta": "தொகுதி சீரமைப்பு விமர்சனம் குறித்து ராகுல் காந்திக்கு முதல்வர் ஸ்டாலின் பதிலடி",
+      "core_message_en": "Defended the government's governance track record and dismissed opposition accusations regarding the delimitation bill as groundless.",
+      "core_message_ta": "தொகுதி சீரமைப்பு விவகாரம் குறித்த விமர்சனங்களை நிராகரித்து, திமுகவின் நிலைப்பாட்டை நியாயப்படுத்தினார்.",
+      "target_party_or_issue": "Congress / Delimitation Bill",
       "source_tier": "Tier 5 (Direct Official Handle)",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "DMK High Command Official Statement"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "DMK High Command Statement"
       }
     }
   ],
   "political_criticisms_and_rebuttals": [
     {
-      "accuser_leader_or_party": "Nainar Nagendran (BJP)",
-      "targeted_leader_or_party": "TVK Administration / State Government",
-      "core_criticism_en": "Questioned indirect appointments using public taxpayers' money.",
-      "core_criticism_ta": "மக்கள் வரிப்பணத்தில் மறைமுக நியமனங்கள் செய்யப்படுவதாகக் குற்றம்சாட்டினார்.",
-      "rebuttal_or_defense_en": "Defenders argue appointments follow due transparent statutory processes.",
-      "rebuttal_or_defense_ta": "நியமனங்கள் வெளிப்படையான சட்டபூர்வமான முறையிலேயே மேற்கொள்ளப்படுவதாக விளக்கமளிக்கப்பட்டது.",
-      "political_significance": "Highlights rising friction between opposition parties and new administrative appointees.",
+      "accuser_leader_or_party": "Rahul Gandhi (Congress)",
+      "targeted_leader_or_party": "M.K. Stalin (DMK)",
+      "core_criticism_en": "DMK's support for the delimitation Bill represents the 'biggest betrayal' of Tamils and plays into an RSS-BJP plan to steal the electoral system.",
+      "core_criticism_ta": "திமுக தொகுதி சீரமைப்பு மசோதாவை ஆதரிப்பது தமிழர்களுக்குச் செய்யும் மிகப்பெரிய துரோகம் என்று விமர்சனம்.",
+      "rebuttal_or_defense_en": "CM M.K. Stalin retorted by dismissing the allegations and labeling the criticism a scratched record.",
+      "rebuttal_or_defense_ta": "இது குறித்து முதல்வர் ஸ்டாலின் கடுமையான எதிர்வினையாற்றி, இந்த விமர்சனங்களை தேய்ந்த சாதனமாக வர்ணித்தார்.",
+      "political_significance": "Highlights underlying friction points between alliance partners in Tamil Nadu over national legislative policies.",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "Political Criticism on Appointments"
+        "image_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "caption": "Political exchange between leaders"
       }
     }
   ],
   "prime_time_debates": [
     {
-      "show_name": "Ayutha Ezhuthu",
-      "channel": "Thanthi TV",
-      "topic_en": "Political Alliances and Surrender Allegations against Parties",
-      "topic_ta": "அரசியல் கூட்டணிகள் மற்றும் சமரசக் குற்றச்சாட்டுகள்",
+      "show_name": "Special News Debate",
+      "channel": "The Hindu / Regional News Networks",
+      "topic_en": "Delimitation Bill Politics and Alliance Dynamics in Tamil Nadu",
+      "topic_ta": "தொகுதி சீரமைப்பு அரசியலும் தமிழக கூட்டணி நிலவரமும்",
       "panelists_or_parties": [
-        "Manickam Tagore",
+        "DMK Representatives",
+        "Congress Representatives",
         "Political Analysts"
       ],
-      "clash_summary_en": "Heated debate over whether state parties are compromising with national entities due to pending legal probes.",
-      "clash_summary_ta": "வழக்குகளுக்குப் பயந்து தேசியக் கட்சிகளுடன் மாநிலக் கட்சிகள் சமரசம் செய்துகொள்கிறதா என்பது குறித்து காரசார விவாதம்.",
-      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
-      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png"
+      "clash_summary_en": "Debate focused on the sudden friction between alliance partners DMK and Congress following statements on the national delimitation framework.",
+      "clash_summary_ta": "தேசிய அளவிலான தொகுதி சீரமைப்பு விவகாரத்தில் திமுக - காங்கிரஸ் இடையே ஏற்பட்டுள்ள உரசல் குறித்து விவாதிக்கப்பட்டது.",
+      "video_url": "https://www.thehindu.com",
+      "thumbnail_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg"
     }
   ],
-  "mous_and_investments": [
-    {
-      "company_or_investor": "Medical Equipment Manufacturing Firm",
-      "sector": "Healthcare & Manufacturing",
-      "investment_amount_inr": "₹1,500 Crore",
-      "jobs_created": "2,000 Projected Jobs",
-      "location_district": "Oragadam, Kanchipuram",
-      "status": "MoU Signed",
-      "details_en": "State-of-the-art medical equipment manufacturing plant MoU signed in the presence of state leadership.",
-      "details_ta": "முதலமைச்சர் முன்னிலையில் ஒரகடத்தில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
-      "media": {
-        "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "Oragadam MoU Signing Ceremony"
-      }
-    }
-  ],
+  "mous_and_investments": [],
   "statewide_politics": [
     {
-      "party_or_leader": "AIADMK (Edappadi K. Palaniswami)",
-      "topic_en": "Demand for Immediate Assembly Session on Delimitation",
-      "topic_ta": "தொகுதி மறுவரையறை குறித்து உடனடியாக சட்டமன்றத்தைக் கூட்ட கோரிக்கை",
-      "analysis_en": "AIADMK is intensifying pressure on the government to convene the assembly to discuss the potential impacts of constituency delimitation.",
-      "analysis_ta": "தொகுதி மறுவரையறை விவகாரம் குறித்து விவாதிக்க தமிழக அரசு உடனடியாக சட்டமன்றத்தைக் கூட்ட வேண்டும் என்று எடப்பாடி பழனிசாமி கோரிக்கை விடுத்துள்ளார்.",
+      "party_or_leader": "Madras High Court",
+      "topic_en": "Madras HC dismisses election petitions against TVK and DMK MLAs",
+      "topic_ta": "தவெக மற்றும் திமுக எம்.எல்.ஏக்களுக்கு எதிரான தேர்தல் வழக்குகளை தள்ளுபடி செய்தது சென்னை உயர் நீதிமன்றம்",
+      "analysis_en": "Justices K. Kumaresh Babu and N. Senthilkumar rejected election petitions filed against TVK MLA T. Arun Kumar and DMK MLA R. Lakshmanan, clearing legal clouds over their assembly mandates.",
+      "analysis_ta": "நீதிபதிகள் கே. குமரேஷ் பாபு மற்றும் என். செந்தில்குமார் அமர்வு, தவெக எம்.எல்.ஏ அருண்குமார் மற்றும் திமுக எம்.எல்.ஏ லட்சுமணன் ஆகியோருக்கு எதிரான தேர்தல் வழக்குகளை தள்ளுபடி செய்து தீர்ப்பளித்தது.",
       "media": {
-        "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
-        "caption": "AIADMK Press Statement on Delimitation"
+        "media_type": "photo",
+        "image_url": "https://th-i.thgim.com/public/incoming/tfqtef/article71808734.ece/alternates/LANDSCAPE_1200/Madras%20High%20Court%20Building_2.jpg",
+        "caption": "Madras High Court Building"
       }
     }
   ],
   "bills_and_governance": [
     {
-      "title_en": "Constituency Delimitation Resolution Framework",
-      "title_ta": "தொகுதி மறுவரையறை தீர்மான வடிவமைப்பு",
-      "impact_en": "Aims to protect Tamil Nadu's representation share and federal rights in Parliament.",
-      "impact_ta": "நாடாளுமன்றத்தில் தமிழ்நாட்டின் பிரதிநிதித்துவ உரிமைகளைப் பாதுகாப்பதை நோக்கமாகக் கொண்டுள்ளது."
+      "title_en": "Modification of Procedure for Agricultural Land Conversion",
+      "title_ta": "விவசாய நில பயன்பாட்டு மாற்றத்திற்கான நடைமுறை மாற்றம்",
+      "impact_en": "The Tamil Nadu government discontinued the practice of requiring prior concurrence from respective District Collectors for non-agricultural land use conversions, streamlining bureaucratic processes.",
+      "impact_ta": "விவசாய நிலங்களை விவசாயம் அல்லாத பிற பயன்பாடுகளுக்கு மாற்றுவதற்கு மாவட்ட ஆட்சியரின் முன்னனுமதி பெற வேண்டிய நடைமுறையை தமிழக அரசு ரத்து செய்துள்ளது."
     }
   ],
-  "raw_sources_count": 224,
+  "raw_sources_count": 12,
   "tier_distribution": {
-    "1": 29,
-    "2": 60,
-    "3": 13,
-    "4": 24,
-    "5": 90
+    "1": 0,
+    "2": 12,
+    "3": 0,
+    "4": 0,
+    "5": 0
   },
-  "generated_at": "2026-12-13T16:27:52.290547"
+  "generated_at": "2026-12-14T04:12:02.640256"
 }

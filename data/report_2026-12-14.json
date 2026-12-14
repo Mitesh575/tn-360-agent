@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-14",
+  "executive_tldr_en": [
+    "The Tamil Nadu government modified land-use procedures, dropping the requirement for prior Collector concurrence to convert agricultural land for non-agricultural purposes.",
+    "A major political row erupted between the DMK and Congress after Rahul Gandhi termed DMK's stance on the delimitation Bill the 'biggest betrayal' of Tamils, prompting CM M.K. Stalin to retort sharply.",
+    "The Madras High Court dismissed election petitions challenging the victory of TVK and DMK MLAs in Tiruvallur and Villupuram constituencies respectively.",
+    "Concerns persist regarding TASMAC outlets overcharging customers and resisting UPI payments, even as officials promise strict action against malpractices."
+  ],
+  "executive_tldr_ta": [
+    "விவசாய நிலங்களை விவசாயம் அல்லாத பிற பயன்பாடுகளுக்கு மாற்றுவதற்கான நடைமுறைகளை தமிழக அரசு மாற்றியமைத்துள்ளது; மாவட்ட ஆட்சியரின் முன்னனுமதி பெற வேண்டிய நடைமுறை கைவிடப்பட்டுள்ளது.",
+    "மக்களவைத் தொகுதி சீரமைப்பு மசோதாவை திமுக ஆதரிப்பது தமிழர்களுக்கு இழைக்கப்பட்ட 'மிகப்பெரிய துரோகம்' என்று ராகுல் காந்தி கூறிய குற்றச்சாட்டுக்கு முதல்வர் மு.க.ஸ்டாலின் பதிலடி கொடுத்துள்ளார்.",
+    "திருவள்ளூர் மற்றும் விழுப்புரம் தொகுதிகளில் வெற்றிபெற்ற தவெக மற்றும் திமுக எம்.எல்.ஏக்களின் வெற்றியை எதிர்த்து தாக்கல் செய்யப்பட்ட தேர்தல் வழக்குகளை சென்னை உயர் நீதிமன்றம் தள்ளுபடி செய்தது.",
+    "டாஸ்மாக் கடைகளில் தொடர்ந்து கூடுதல் கட்டணம் வசூலிக்கப்படுவதும், யுபிஐ கட்டண முறையை ஊழியர்கள் மறுப்பதும் குறித்த புகார்கள் எழுந்துள்ள நிலையில், கடுமையான நடவடிக்கை எடுக்கப்படும் என அதிகாரிகள் தெரிவித்துள்ளனர்."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Delimitation Bill and Alliance Tensions",
+      "issue_ta": "தொகுதி சீரமைப்பு மசோதா மற்றும் கூட்டணி உரசல்",
+      "trigger_context": "Rahul Gandhi's published article attacking DMK's stance on the delimitation Bill as a betrayal of Tamils.",
+      "parties_involved": [
+        "DMK",
+        "Congress"
+      ],
+      "key_speakers": [
+        "M.K. Stalin",
+        "Rahul Gandhi"
+      ],
+      "opposition_stance_en": "Congress high command claimed supporting the delimitation framework enables an RSS-BJP conspiracy to undermine Southern representation and steal the electoral system.",
+      "government_reply_en": "CM M.K. Stalin hit back fiercely, dismissing the remarks and criticizing the claims as a recycled, scratched record.",
+      "outcome_en": "Public verbal sparring via print media and statements; heightened political friction.",
+      "details_ta": "மக்களவைத் தொகுதி சீரமைப்பு மசோதா விவகாரத்தில் திமுகவின் நிலைப்பாட்டை ராகுல் காந்தி கடுமையாக விமர்சித்ததை அடுத்து, முதல்வர் ஸ்டாலின் அதற்கு உடனடியாக பதிலடி கொடுத்துள்ளார்.",
+      "intensity": "High",
+      "media": {
+        "media_type": "photo",
+        "url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "thumbnail_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "caption": "Rahul Gandhi and M.K. Stalin political exchange regarding delimitation"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Stalin hits back at Rahul Gandhi over Delimitation Bill criticism",
+      "statement_headline_ta": "தொகுதி சீரமைப்பு விமர்சனம் குறித்து ராகுல் காந்திக்கு முதல்வர் ஸ்டாலின் பதிலடி",
+      "core_message_en": "Defended the government's governance track record and dismissed opposition accusations regarding the delimitation bill as groundless.",
+      "core_message_ta": "தொகுதி சீரமைப்பு விவகாரம் குறித்த விமர்சனங்களை நிராகரித்து, திமுகவின் நிலைப்பாட்டை நியாயப்படுத்தினார்.",
+      "target_party_or_issue": "Congress / Delimitation Bill",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "DMK High Command Statement"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "Rahul Gandhi (Congress)",
+      "targeted_leader_or_party": "M.K. Stalin (DMK)",
+      "core_criticism_en": "DMK's support for the delimitation Bill represents the 'biggest betrayal' of Tamils and plays into an RSS-BJP plan to steal the electoral system.",
+      "core_criticism_ta": "திமுக தொகுதி சீரமைப்பு மசோதாவை ஆதரிப்பது தமிழர்களுக்குச் செய்யும் மிகப்பெரிய துரோகம் என்று விமர்சனம்.",
+      "rebuttal_or_defense_en": "CM M.K. Stalin retorted by dismissing the allegations and labeling the criticism a scratched record.",
+      "rebuttal_or_defense_ta": "இது குறித்து முதல்வர் ஸ்டாலின் கடுமையான எதிர்வினையாற்றி, இந்த விமர்சனங்களை தேய்ந்த சாதனமாக வர்ணித்தார்.",
+      "political_significance": "Highlights underlying friction points between alliance partners in Tamil Nadu over national legislative policies.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg",
+        "caption": "Political exchange between leaders"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Special News Debate",
+      "channel": "The Hindu / Regional News Networks",
+      "topic_en": "Delimitation Bill Politics and Alliance Dynamics in Tamil Nadu",
+      "topic_ta": "தொகுதி சீரமைப்பு அரசியலும் தமிழக கூட்டணி நிலவரமும்",
+      "panelists_or_parties": [
+        "DMK Representatives",
+        "Congress Representatives",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Debate focused on the sudden friction between alliance partners DMK and Congress following statements on the national delimitation framework.",
+      "clash_summary_ta": "தேசிய அளவிலான தொகுதி சீரமைப்பு விவகாரத்தில் திமுக - காங்கிரஸ் இடையே ஏற்பட்டுள்ள உரசல் குறித்து விவாதிக்கப்பட்டது.",
+      "video_url": "https://www.thehindu.com",
+      "thumbnail_url": "https://th-i.thgim.com/public/incoming/k6g5ns/article71810663.ece/alternates/LANDSCAPE_1200/TH12-Iqbal-RahuGKRGU2STB.3.jpg.jpg"
+    }
+  ],
+  "mous_and_investments": [],
+  "statewide_politics": [
+    {
+      "party_or_leader": "Madras High Court",
+      "topic_en": "Madras HC dismisses election petitions against TVK and DMK MLAs",
+      "topic_ta": "தவெக மற்றும் திமுக எம்.எல்.ஏக்களுக்கு எதிரான தேர்தல் வழக்குகளை தள்ளுபடி செய்தது சென்னை உயர் நீதிமன்றம்",
+      "analysis_en": "Justices K. Kumaresh Babu and N. Senthilkumar rejected election petitions filed against TVK MLA T. Arun Kumar and DMK MLA R. Lakshmanan, clearing legal clouds over their assembly mandates.",
+      "analysis_ta": "நீதிபதிகள் கே. குமரேஷ் பாபு மற்றும் என். செந்தில்குமார் அமர்வு, தவெக எம்.எல்.ஏ அருண்குமார் மற்றும் திமுக எம்.எல்.ஏ லட்சுமணன் ஆகியோருக்கு எதிரான தேர்தல் வழக்குகளை தள்ளுபடி செய்து தீர்ப்பளித்தது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://th-i.thgim.com/public/incoming/tfqtef/article71808734.ece/alternates/LANDSCAPE_1200/Madras%20High%20Court%20Building_2.jpg",
+        "caption": "Madras High Court Building"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Modification of Procedure for Agricultural Land Conversion",
+      "title_ta": "விவசாய நில பயன்பாட்டு மாற்றத்திற்கான நடைமுறை மாற்றம்",
+      "impact_en": "The Tamil Nadu government discontinued the practice of requiring prior concurrence from respective District Collectors for non-agricultural land use conversions, streamlining bureaucratic processes.",
+      "impact_ta": "விவசாய நிலங்களை விவசாயம் அல்லாத பிற பயன்பாடுகளுக்கு மாற்றுவதற்கு மாவட்ட ஆட்சியரின் முன்னனுமதி பெற வேண்டிய நடைமுறையை தமிழக அரசு ரத்து செய்துள்ளது."
+    }
+  ],
+  "raw_sources_count": 12,
+  "tier_distribution": {
+    "1": 0,
+    "2": 12,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "generated_at": "2026-12-14T04:12:02.640256"
+}
