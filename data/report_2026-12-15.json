@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-15",
+  "executive_tldr_en": [
+    "State politics heat up with intense friction between the ruling TVK government and opposition parties, particularly DMK, over governance style, alleged forced collections, and public criticisms.",
+    "Major investments move forward as a high-tech medical equipment manufacturing plant is signed in Oragadam under the Chief Minister's presence, boosting industrial growth.",
+    "Judicial scrutiny intensifies on religious and administrative issues, notably the Supreme Court's sharp inquiries regarding the Thiruparankundram lamp controversy and Chidambaram temple committee oversight.",
+    "Delimitation debate continues to spark cross-party verbal duels, involving accusations between DMK high command and national opposition figures regarding historical stances."
+  ],
+  "executive_tldr_ta": [
+    "ஆளுங்கட்சியான தவெகவுக்கும் பிரதான எதிர்க்கட்சியான திமுகவுக்கும் இடையே ஆட்சி முறை மற்றும் கட்டாய வசூல் குற்றச்சாட்டுகள் தொடர்பாக அரசியல் களம் சூடுபிடித்துள்ளது.",
+    "முதலமைச்சர் முன்னிலையில் ஒரகடத்தில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலைக்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தாகி, தொழில் துறை வளர்ச்சி பெற்றுள்ளது.",
+    "திருப்பரங்குன்றம் தீபம் விவகாரம் மற்றும் சிதம்பரம் கோயில் கண்காணிப்பு குழு குறித்த உச்சநீதிமன்றத்தின் கடுமையான கேள்விகள் மற்றும் உத்தரவுகள் அரசியல் மற்றும் நீதித்துறையில் கவனத்தை பெற்றுள்ளன.",
+    "தொகுதி மறுவரையறை மசோதா தொடர்பாக திமுக தலைமைக்கும் தேசிய தலைவர்களுக்கும் இடையே வார்த்தைப் போர் தொடர்கிறது."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Assembly uproar over government functioning, administrative delays, and opposition walkouts.",
+      "issue_ta": "அரசு நிர்வாகம் மற்றும் தவெக அரசின் செயல்பாடு குறித்த சட்டமன்ற அமளி மற்றும் வெளிநடப்பு.",
+      "trigger_context": "Heated debates on governance style, 'Kutty Story' references by CM Vijay, and counter-allegations from DMK legislators.",
+      "parties_involved": [
+        "TVK",
+        "DMK"
+      ],
+      "key_speakers": [
+        "Chief Minister Vijay",
+        "DMK Floor Leaders"
+      ],
+      "opposition_stance_en": "DMK lawmakers protested against administrative handling, staging walkouts and raising slogans.",
+      "government_reply_en": "The treasury benches defended their governance, dismissing opposition criticism as political frustration.",
+      "outcome_en": "Walkout / Speaker intervened",
+      "details_ta": "சட்டமன்றத்தில் முதல்வர் விஜய்யின் பதில்கள் மற்றும் 'குட்டி ஸ்டோரி' விவகாரங்களை ஒட்டி காரசாரமான விவாதங்கள் நடைபெற்று, திமுகவினர் வெளிநடப்புச் செய்தனர்.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://img.youtube.com/vi/CBMiVEFVX3l/hqdefault.jpg",
+        "caption": "TN Assembly Ruckus and Walkout Highlights"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Rebuttal on Delimitation Stance",
+      "statement_headline_ta": "தொகுதி மறுவரையறை குறித்த விளக்கம்",
+      "core_message_en": "Addressed criticisms regarding the delimitation bill, asserting that DMK's core demands were successfully incorporated.",
+      "core_message_ta": "தொகுதி மறுவரையறை மசோதாவில் தி.மு.க. முன்வைத்த கோரிக்கைகள் ஏற்கப்பட்டதை சுட்டிக்காட்டி அறிக்கை வெளியிட்டார்.",
+      "target_party_or_issue": "Delimitation Bill & National Opposition",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK High Command Official Statement"
+      }
+    },
+    {
+      "leader_name": "Udhayanidhi Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Condemnation of TVK cadres' aggressive collection tactics",
+      "statement_headline_ta": "தவெகவினரின் கட்டாய வசூல் மற்றும் ரவுடித்தனத்திற்கு கண்டனம்",
+      "core_message_en": "Accused TVK members of extortion and turning party events into public harassment under the current dispensation.",
+      "core_message_ta": "கட்சி நிகழ்ச்சிகளுக்காக பொதுமக்களிடம் தவெகவினர் கட்டாய வசூலில் ஈடுபடுவதை கடுமையாக விமர்சித்து எக்ஸ் தளத்தில் பதிவிட்டார்.",
+      "target_party_or_issue": "TVK",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "DMK Minister X Statement Poster"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "TVK Representatives",
+      "targeted_leader_or_party": "Kanimozhi & DMK Leadership",
+      "core_criticism_en": "Questioned Kanimozhi's silence on crucial governance and state rights issues.",
+      "core_criticism_ta": "முக்கிய பொதுப் பிரச்சினைகளில் கனிமொழியின் மவுனம் ஏன் என்று தவெக கேள்வி எழுப்பியது.",
+      "rebuttal_or_defense_en": "DMK leaders retaliated by pointing out administrative flaws and counter-attacking the ruling party's lack of legislative experience.",
+      "rebuttal_or_defense_ta": "திமுக தரப்பினர் தவெக அரசின் நிர்வாகத் திறமையின்மையைச் சுட்டிக்காட்டி பதிலடி கொடுத்தனர்.",
+      "political_significance": "Intensifying face-off between the principal opposition DMK and the ruling TVK.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Political Clash between DMK and TVK"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Judicial inquiries into temple issues and political silence",
+      "topic_ta": "கோயில் விவகாரங்கள் மற்றும் நீதிமன்றக் கேள்விகள் குறித்த விவாதம்",
+      "panelists_or_parties": [
+        "DMK",
+        "AIADMK",
+        "TVK",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Panelists debated the Supreme Court's sharp queries on the Thiruparankundram lamp issue and the government's stance.",
+      "clash_summary_ta": "திருப்பரங்குன்றம் தீபம் விவகாரத்தில் உச்சநீதிமன்றத்தின் கேள்விகள் மற்றும் அரசின் நடவடிக்கைகள் குறித்து காரசார விவாதம்.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Medical Equipment Manufacturer (Oragadam)",
+      "sector": "Healthcare & Medical Technology",
+      "investment_amount_inr": "₹820+ Crore",
+      "jobs_created": "High-tech manufacturing jobs",
+      "location_district": "Oragadam, Kancheepuram District",
+      "status": "MoU Signed",
+      "details_en": "An MoU was signed in the presence of Chief Minister for establishing a state-of-the-art medical equipment manufacturing plant near Chennai.",
+      "details_ta": "முதலமைச்சர் முன்னிலையில் ஒரகத்தில் ரூ.820 கோடியே பல முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MoU Signing Ceremony for Medical Equipment Plant"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "AIADMK",
+      "topic_en": "Internal party strategy meetings and general council preparations",
+      "topic_ta": "அதிமுக பொதுக்குழு மற்றும் அடுத்த கட்ட அரசியல் நகர்வுகள்",
+      "analysis_en": "Edappadi K. Palaniswami is consolidating party machinery and strategizing against both the ruling dispensation and primary rivals.",
+      "analysis_ta": "எடப்பாடி பழனிசாமி தலைமையில் அதிமுகவின் பொதுக்குழு மற்றும் அடுத்த கட்ட நடவடிக்கைகள் குறித்து தீவிர ஆலோசனைகள் நடந்து வருகின்றன.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/AIADMK_flag.svg/320px-AIADMK_flag.svg.png",
+        "caption": "AIADMK Party Flag & Leadership"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Delimitation & Legislative Resolutions",
+      "title_ta": "தொகுதி மறுவரையறை மற்றும் சட்டமன்ற மசோதாக்கள்",
+      "impact_en": "Addressed concerns regarding parliamentary representation fairness and federal rights for southern states.",
+      "impact_ta": "தென் மாநிலங்களின் நாடாளுமன்ற பிரதிநிதித்துவம் மற்றும் மாநில உரிமைகள் தொடர்பான விவாதங்களை உருவாக்கியுள்ளது."
+    }
+  ],
+  "raw_sources_count": 223,
+  "tier_distribution": {
+    "1": 30,
+    "2": 60,
+    "3": 11,
+    "4": 24,
+    "5": 90
+  },
+  "generated_at": "2026-12-15T21:59:29.338828"
+}
