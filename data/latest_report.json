@@ -1,40 +1,41 @@
 {
   "date": "2026-12-16",
   "executive_tldr_en": [
-    "Major political uproar sparked across Tamil Nadu following a viral video of a TVK functionary forcing a youth to fall at his feet, leading to swift expulsion and subsequent police arrests.",
-    "Intense legislative and political exchanges continue surrounding delimitation, electronic voting machine protocols (EVM vs VVPAT), and aggressive war-of-words between DMK and TVK leadership.",
-    "Substantial industrial momentum registered as Guidance TN secures high-value manufacturing pacts, including a major medical equipment production plant near Oragadam exceeding ₹820 crores.",
-    "Judicial scrutiny intensifies on legacy civil-religious disputes, notably the Supreme Court intervention regarding the Thiruparangundram controversy and committee protocols."
+    "Intense political sparring continues between DMK leadership and the newly emerged Tamilaga Vettri Kazhagam (TVK) administration regarding local governance issues and public collections.",
+    "Major industrial development: A state-of-the-art medical equipment manufacturing plant is established near Oragadam with an investment exceeding ₹820 crores under official government auspices.",
+    "Legal and administrative friction surfaces as the Supreme Court stays the government-appointed committee inspecting state prisons, while controversies around delimitation and political alliances heat up.",
+    "Digital and broadcast media report heightened verbal clashes between ruling and opposition figures regarding corruption allegations, governance stability, and administrative oversight."
   ],
   "executive_tldr_ta": [
-    "தவெக நிர்வாகி ஒருவர் இளைஞரை காலில் விழவைத்த விவகாரம் மற்றும் அதனால் ஏற்பட்ட கைது நடவடிக்கைகள் தமிழக அரசியலில் பெரும் அதிர்வலைகளை ஏற்படுத்தியுள்ளது.",
-    "தொகுதி மறுவரையறை, மின்னணு வாக்குப்பதிவு இயந்திரங்கள் (EVM vs VVPAT) மற்றும் திமுக - தவெக இடையேயான காரசாரமான வார்த்தைப் போர்கள் தீவிரமடைந்துள்ளன.",
-    "ஒரகடத்தில் ரூ.820 கோடியே ஊடாக அதிநவீன மருத்துவ உபகரண ஆலை அமைக்க ஒப்பந்தம் கையெழுத்தாகியுள்ளதன் மூலம் தமிழகத்தின் தொழில் வளர்ச்சி வேகம் பெற்றுள்ளது.",
-    "திருப்பரங்குன்றம் விவகாரம் மற்றும் உச்ச நீதிமன்றத்தின் தலையீடு போன்ற நீதித்துறை சார்ந்த நடவடிக்கைகள் அரசியல் களத்தில் முக்கியத்துவம் பெற்றுள்ளன."
+    "திமுக தலைமைக்கும் புதிதாக உருவெடுத்துள்ள தவெக நிர்வாகத்திற்கும் இடையே உள்ளாட்சிப் பிரச்சினைகள் மற்றும் பொது வசூல் விவகாரங்களில் அரசியல் மோதல் தீவிரமடைந்துள்ளது.",
+    "முக்கிய தொழில் வளர்ச்சி: ஒரகடத்தில் அரசு முன்னிலையில் ரூ.820 கோடிக்கும் அதிகமான முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்கப்படுவதற்கான ஒப்பந்தம் கையெழுத்தಾಗಿದೆ.",
+    "சிறைச்சாலைகளை ஆய்வு செய்ய அரசு அமைத்த குழுவுக்கு உச்ச நீதிமன்றம் தடை விதித்துள்ளதுடன், தொகுதி மறுவரையறை மற்றும் கூட்டணிக் குழப்பங்கள் குறித்த விவாதங்கள் சூடுபிடித்துள்ளன.",
+    "ஊழல் குற்றச்சாட்டுகள், நிர்வாக ஸ்திரத்தன்மை மற்றும் ஆட்சி முறை குறித்து ஆளும் மற்றும் எதிர்க்கட்சித் தலைவர்கள் இடையே டிஜிட்டல் மற்றும் தொலைக்காட்சி ஊடகங்களில் காரசார விவாதங்கள் நடந்து வருகின்றன."
   ],
   "heated_assembly_moments": [
     {
-      "issue_en": "Legislative debate over Electronic Voting Machines (EVM), VVPAT transparency, and governance oversight.",
-      "issue_ta": "மின்னணு வாக்குப்பதிவு இயந்திரங்கள் (EVM) மற்றும் VVPAT வெளிப்படைத்தன்மை குறித்த சட்டமன்ற விவாதம்.",
-      "trigger_context": "Opposition questioning the administrative stance and protocols surrounding election equipment implementation.",
+      "issue_en": "Governance Stability and Allegations of Extortion by Ruling Party Members",
+      "issue_ta": "ஆட்சி ஸ்திரத்தன்மை மற்றும் தவெகவினர் மீது கட்டாய வசூல் குற்றச்சாட்டுகள்",
+      "trigger_context": "Allegations from opposition figures regarding forced collections for party events and general administrative challenges.",
       "parties_involved": [
         "DMK",
         "TVK"
       ],
       "key_speakers": [
-        "M.K. Stalin",
-        "Ruling Treasury Bench Members"
+        "Udhayanidhi Stalin",
+        "Marie Wilson",
+        "Murthy"
       ],
-      "opposition_stance_en": "Demanded absolute transparency and questioned the underlying rationale of procedural choices in upcoming local body polls.",
-      "government_reply_en": "Asserted that all statutory protocols are strictly followed and criticized opposition attempts to politicize routine administrative mechanisms.",
-      "outcome_en": "Speaker intervened / Normal proceedings resumed after brief tension",
-      "details_ta": "உள்ளாட்சித் தேர்தல் மற்றும் வாக்குப்பதிவு இயந்திரங்களின் பயன்பாடு குறித்து திமுக மற்றும் அரசு தரப்பினரிடையே காரசாரமான வாதங்கள் நடைபெற்றன.",
+      "opposition_stance_en": "Claimed that local administrative governance is facing disruptions and that TVK members are overstepping bounds through public collections.",
+      "government_reply_en": "Rebutted opposition claims robustly, questioning the validity of accusations and challenging critics to prove corruption claims or step down.",
+      "outcome_en": "Speaker intervened / Heated verbal exchanges across platforms",
+      "details_ta": "தவெக நிர்வாகிகளின் செயல்பாடுகள் மற்றும் பொதுமக்களிடம் கட்டாய வசூல் செய்வதாகக் கூறப்படும் குற்றச்சாட்டுகள் குறித்து திமுக மற்றும் எதிர்க்கட்சிகளுக்கு இடையே கடுமையான கருத்து மோதல்கள் வெடித்துள்ளன.",
       "intensity": "High",
       "media": {
         "media_type": "youtube_video",
-        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
         "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "TN Assembly Floor Debate on Electoral Procedures"
+        "caption": "Ayutha Ezhuthu Debate on TVK vs DMK governance friction"
       }
     }
   ],
@@ -42,32 +43,32 @@
     {
       "leader_name": "M.K. Stalin",
       "party": "DMK",
-      "statement_headline_en": "Criticism of Delimitation and Electoral Integrity",
-      "statement_headline_ta": "தொகுதி மறுவரையறை மற்றும் தேர்தல் நேர்மை குறித்த கண்டனம்",
-      "core_message_en": "Addressed ongoing concerns about the delimitation process and questioned the government's electoral transparency choices.",
-      "core_message_ta": "தொகுதி மறுவரையறை மசோதா மற்றும் தேர்தல் முறைகள் குறித்த திமுகவின் நிலைப்பாட்டை சுட்டிக்காட்டி அறிக்கை வெளியீடு.",
-      "target_party_or_issue": "Delimitation process and governance transparency",
+      "statement_headline_en": "Critique of Opposing Governance and Administrative Overreach",
+      "statement_headline_ta": "எதிர்க்கட்சி மற்றும் புதிய நிர்வாகத்தின் முறைகேடுகள் குறித்த கண்டனம்",
+      "core_message_en": "Highlighted alleged administrative shortcomings and misuse of authority under the newly formed political landscape.",
+      "core_message_ta": "புதிய அரசியல் சூழலில் அதிகார துஷ்பிரயோகம் மற்றும் நிர்வாகச் சீர்கேடுகள் குறித்து கடுமையான விமர்சனங்கள் முன்வைக்கப்பட்டுள்ளன.",
+      "target_party_or_issue": "TVK Administration",
       "source_tier": "Tier 5 (Direct Official Handle)",
       "media": {
         "media_type": "photo",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "DMK High Command Official Statement"
+        "caption": "DMK Official High Command Statement"
       }
     }
   ],
   "political_criticisms_and_rebuttals": [
     {
-      "accuser_leader_or_party": "Udhayanidhi Stalin & DMK Ministers",
+      "accuser_leader_or_party": "DMK Ministers / Udhayanidhi Stalin",
       "targeted_leader_or_party": "Tamilaga Vettri Kazhagam (TVK)",
-      "core_criticism_en": "Severe condemnation of TVK functionaries following an incident where a youth was forced to fall at a leader's feet, labeling the party as a haven for rowdies.",
-      "core_criticism_ta": "இளைஞரை காலில் விழவைத்த தவெக நிர்வாகியின் செயலைக் கண்டித்து, தவெகவினரின் தொல்லை எல்லை மீறுவதாகக் குற்றச்சாட்டு.",
-      "rebuttal_or_defense_en": "TVK high command swiftly expelled the erring functionary (Purushothaman), distancing the party from rogue elements while law enforcement proceeded with arrests.",
-      "rebuttal_or_defense_ta": "சம்பந்தப்பட்ட நிர்வாகியை கட்சியிலிருந்து உடனடியாக நீக்கி தவெக நடவடிக்கை எடுத்ததுடன், சட்டப்பூர்வ நடவடிக்கைகளையும் எதிர்கொண்டது.",
-      "political_significance": "A major flashpoint testing the disciplinary control and public image of the newly emerged political formation.",
+      "core_criticism_en": "Accused TVK members of harassment and forced collections from the public for party events.",
+      "core_criticism_ta": "கட்சி நிகழ்ச்சிகளுக்காகப் பொதுமக்களிடம் தவெகவினர் கட்டாய வசூலில் ஈடுபடுவதாகக் குற்றச்சாட்டு.",
+      "rebuttal_or_defense_en": "TVK leadership and local representatives dismissed the allegations as politically motivated smear campaigns.",
+      "rebuttal_or_defense_ta": "இது அரசியல் காழ்ப்புணர்ச்சியால் கட்டவிழ்த்து விடப்பட்ட பொய்ப் பிரச்சாரம் எனத் தவெக தரப்பு பதிலடி தந்துள்ளது.",
+      "political_significance": "Highlights the escalating direct political rivalry between the ruling establishment and the newly prominent political challenger.",
       "media": {
         "media_type": "poster",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "TVK disciplinary action poster and media reports"
+        "caption": "Political exchange between DMK and TVK camps"
       }
     }
   ],
@@ -75,71 +76,61 @@
     {
       "show_name": "Ayutha Ezhuthu",
       "channel": "Thanthi TV",
-      "topic_en": "Alliance dynamics, Congress-DMK equations, and emerging third-front pressures.",
-      "topic_ta": "கூட்டணிச் சிக்கல்கள், காங்கிரஸ் - திமுக உறவு மற்றும் அரசியல் நிலவரங்கள்.",
+      "topic_en": "Effigy Burning Politics: DMK vs Congress & International Tour Critiques: TVK vs DMK",
+      "topic_ta": "உருவ பொம்மை அரசியல்: திமுக vs காங் மற்றும் நார்வே பயண விமர்சனம்: தவெக vs திமுக",
       "panelists_or_parties": [
-        "DMK Reps",
-        "Congress Reps",
+        "DMK Representatives",
+        "Congress Representatives",
+        "TVK Representatives",
         "Political Analysts"
       ],
-      "clash_summary_en": "Heated exchanges regarding seat-sharing friction, historical alliance tensions, and mutual accusations of political compromise.",
-      "clash_summary_ta": "கூட்டணிக்குள் நிலவும் முரண்பாடுகள் மற்றும் காங்கிரஸ் - திமுக இடையேயான கருத்து மோதல்கள் குறித்து காரசார விவாதம்.",
+      "clash_summary_en": "Intense debate centered on recent protests, alliance frictions, and administrative criticisms exchanged between major political forces.",
+      "clash_summary_ta": "கூட்டணிக் குழப்பங்கள், உருவப் பொம்மை எரிப்புப் போராட்டங்கள் மற்றும் அரசின் செயல்பாடுகள் குறித்த காரசாரமான விவாதங்கள்.",
       "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
       "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png"
     }
   ],
   "mous_and_investments": [
     {
-      "company_or_investor": "Global Medical Tech Investor",
-      "sector": "Medical Equipment Manufacturing",
+      "company_or_investor": "Global Medical Equipment Manufacturer",
+      "sector": "Medical Technology & Healthcare",
       "investment_amount_inr": "₹820+ Crore",
-      "jobs_created": "High-skilled manufacturing employment",
-      "location_district": "Oragadam, Chengalpattu District",
+      "jobs_created": "High-tech manufacturing jobs",
+      "location_district": "Oragadam, Kancheepuram District",
       "status": "MoU Signed",
-      "details_en": "Establishment of a state-of-the-art medical equipment manufacturing facility near Chennai under the auspices of Guidance Tamil Nadu.",
-      "details_ta": "சென்னையை அடுத்த ஒரகடத்தில் ரூ.820 கோடியில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்து.",
-      "media": {
-        "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "MoU Signing Ceremony for Medical Equipment Plant"
-      }
+      "details_en": "Agreement signed in the presence of state leadership for establishing a state-of-the-art medical equipment production facility near Oragadam.",
+      "details_ta": "முதலமைச்சர் முன்னிலையில் ஒரகடத்தில் ரூ.820 கோடிக்கும் அதிகமான முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது."
     }
   ],
   "statewide_politics": [
     {
-      "party_or_leader": "Tamilaga Vettri Kazhagam (TVK)",
-      "topic_en": "Expulsion and arrest of functionary over coercion controversy",
-      "topic_ta": "கட்சி நிர்வாகி நீக்கம் மற்றும் கைது நடவடிக்கை",
-      "analysis_en": "Prompt internal disciplinary action helped contain potential electoral damage, though opposition parties continue to weaponize the incident to question party culture.",
-      "analysis_ta": "தவறான செயலில் ஈடுபட்ட நிர்வாகியை கட்சி உடனடியாக நீக்கிய போதிலும், எதிர்க்கட்சிகள் இதனைப் பயன்படுத்தி அரசியல் விமர்சனங்களை முன்வைத்து வருகின்றன.",
+      "party_or_leader": "All Parties",
+      "topic_en": "Supreme Court Intervenes in Prison Inspection Committee & Constituency Delimitation Debates",
+      "topic_ta": "சிறைச்சாலை ஆய்வு குழுவுக்கு உச்ச நீதிமன்றம் தடை மற்றும் தொகுதி மறுவரையறை விவாதங்கள்",
+      "analysis_en": "Judicial intervention halts the state's prison inspection committee while political parties continue intense debates over constituency delimitation and alliance dynamics.",
+      "analysis_ta": "சிறைச்சாலைகளை ஆய்வு செய்ய அரசு அமைத்த குழுவுக்கு உச்ச நீதிமன்றம் தடை விதித்துள்ளதுடன், தொகுதி மறுவரையறை விவகாரத்தில் கட்சிகளுக்கிடையேயான கருத்து மோதல்கள் தீவிரமடைந்துள்ளன.",
       "media": {
-        "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "TVK Party Symbol and Disciplinary Notice"
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "Statewide legal and political developments"
       }
     }
   ],
   "bills_and_governance": [
     {
-      "title_en": "Mamallapuram - Puducherry High-Level Marine Bridge G.O.",
-      "title_ta": "மாமல்லபுரம் - புதுச்சேரி உயர்நிலை கடல்வழிப் பாலம் அரசாணை",
-      "impact_en": "Enhances coastal connectivity, tourism infrastructure, and regional economic transit along the East Coast Road corridor.",
-      "impact_ta": "கிழக்கு கடற்கரை சாலை வழித்தடத்தில் போக்குவரத்து வசதிகளை மேம்படுத்தி, சுற்றுலா மற்றும் பொருளாதார வளர்ச்சியை ஊக்குவிக்கிறது."
-    },
-    {
-      "title_en": "Tamil Nadu Palm Development Board Formation G.O.",
-      "title_ta": "தமிழ்நாடு பனை மேம்பாட்டுக் கழகம் உருவாக்கம் (ரூ.16 கோடி)",
-      "impact_en": "Aims to revive traditional palm cultivation, protect native flora, and support palm-workers' welfare across rural districts.",
-      "impact_ta": "பாரம்பரிய பனை விவசாயத்தை மீட்டெடுக்கவும், பனை தொழிலாளர்களின் நலனைப் பாதுகாக்கவும் ரூ.16 கோடியில் புதிய கழகம் அமைப்பதற்கான அரசாணை வெளியிடப்பட்டுள்ளது."
+      "title_en": "Supreme Court Stay on Prison Inspection Committee",
+      "title_ta": "சிறைச்சாலைகள் ஆய்வு குழுவுக்கு உச்ச நீதிமன்ற தடை உத்தரவு",
+      "impact_en": "Delays the implementation of the government-appointed panel tasked with inspecting prison conditions across the state.",
+      "impact_ta": "சிறைச்சாலைகளை ஆய்வு செய்ய தமிழக அரசு அமைத்த சிறப்புக் குழுவின் நடவடிக்கைகளுக்கு இடைக்காலத் தடை விதிக்கப்பட்டுள்ளது."
     }
   ],
-  "raw_sources_count": 185,
+  "raw_sources_count": 192,
   "tier_distribution": {
-    "1": 29,
-    "2": 36,
-    "3": 10,
+    "1": 30,
+    "2": 59,
+    "3": 7,
     "4": 24,
-    "5": 78
+    "5": 68
   },
-  "generated_at": "2026-12-16T06:20:27.626881"
+  "generated_at": "2026-12-16T21:31:23.075598"
 }
