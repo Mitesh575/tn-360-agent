@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-19",
+  "executive_tldr_en": [
+    "Political tensions escalate between the ruling government and TVK following controversy over local administrative issues, land controversies, and alleged high-handed behavior by local functionaries.",
+    "Major investments boost the state's industrial footprint, including a ₹820+ crore medical equipment manufacturing plant near Chennai and massive solar energy commitments.",
+    "The Madras High Court granted interim relief by permitting the AIADMK General Council meeting scheduled for December 27, averting internal legal roadblocks.",
+    "Intense digital and televised debates focused on opposition criticisms regarding administrative oversight, alliance friction, and governance transparency."
+  ],
+  "executive_tldr_ta": [
+    "உள்ளூர் நிர்வாகச் சிக்கல்கள், நில விவகாரங்கள் மற்றும் தவெக நிர்வாகிகள் மீதான புகார்கள் காரணமாக ஆளும் தரப்புக்கும் தவெகவுக்கும் இடையே அரசியல் மோதல் தீவிரம் அடைந்துள்ளது.",
+    "சென்னை அருகே ரூ.820+ கோடி மருத்துவ உபகரண ஆலை மற்றும் பெரிய சோலார் திட்டங்கள் உள்ளிட்டவை மூலம் மாநிலத்தின் தொழில்துறை வளர்ச்சி வேகம் பெற்றுள்ளது.",
+    "டிசம்பர் 27-ல் நடைபெற உள்ள அதிமுக பொதுக்குழு கூட்டத்திற்கு தடையில்லை என்று சென்னை உயர் நீதிமன்றம் உத்தரவிட்டுள்ளது.",
+    "ஆட்சி நிர்வாக வெளிப்படைத்தன்மை, கூட்டணி உரசல் மற்றும் ஆளுமை குறித்த விவகாரங்கள் குறித்து தொலைக்காட்சிகளிலும் சமூக வலைதளங்களிலும் காரசார விவாதங்கள் நடைபெற்றன."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Confrontation over administrative protocols, MLA vehicle allocations, and governance standards",
+      "issue_ta": "எம்.எல்.ஏ கார் ஒதுக்கீடு மற்றும் நிர்வாக நடைமுறைகள் குறித்த சட்டமன்ற மோதல்",
+      "trigger_context": "Opposition questioning the timing and distribution of official vehicles alongside policy implementation.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "TVK"
+      ],
+      "key_speakers": [
+        "Opposition Leader EPS",
+        "Treasury Benches"
+      ],
+      "opposition_stance_en": "Criticized government priorities and demanded transparent accounting on public resource allocation.",
+      "government_reply_en": "Defended official protocol and emphasized continuous development works across all districts.",
+      "outcome_en": "Speaker intervened / Normal proceedings resumed",
+      "details_ta": "சட்டமன்றத்தில் எம்.எல்.ஏ-க்களின் அரசு கார் ஒதுக்கீடு மற்றும் நிர்வாகத் திறமை குறித்து எதிர்க்கட்சிகள் எழுப்பிய கேள்டிகளுக்கு அமைச்சர்கள் பதிலளித்தனர்.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "TN Assembly Livestream & Ruckus Highlights"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Condemnation of violence and opposition governance failures",
+      "statement_headline_ta": "வன்முறை சம்பவங்கள் மற்றும் எதிர்க்கட்சிகளின் செயல்களுக்கு கண்டனம்",
+      "core_message_en": "Addressed law and order maintenance across districts, condemning anti-social elements and targeted political provocations.",
+      "core_message_ta": "மாவட்டங்களில் சட்டம்-ஒழுங்கைப் பாதுகாப்பது குறித்தும், சமூக விரோத செயல்களைக் கண்டித்தும் அறிக்கை வெளியிடப்பட்டது.",
+      "target_party_or_issue": "Law & Order / Opposition parties",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK Official High Command Statement"
+      }
+    },
+    {
+      "leader_name": "Edappadi Palaniswami",
+      "party": "AIADMK",
+      "statement_headline_en": "Critique on administrative lapses and hasty NOC approvals",
+      "statement_headline_ta": "நிशासन குறைபாடுகள் மற்றும் அவசர அனுமதிகள் மீதான விமர்சனம்",
+      "core_message_en": "Highlighted governance shortcomings, demanding accountability on public safety and procedural transparency.",
+      "core_message_ta": "பொதுப் பாதுகாப்பு மற்றும் செயல்முறை வெளிப்படைத்தன்மை குறித்து அரசின் நிர்வாகச் சீர்கேடுகளைச் சுட்டிக் காட்டினார்.",
+      "target_party_or_issue": "Ruling Government Administration",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "AIADMK Leader Press Statement"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "AIADMK & NTK (Seeman)",
+      "targeted_leader_or_party": "Ruling Government / TVK",
+      "core_criticism_en": "Accused the administration of double standards, delayed safety clearances, and high-handed functionary behavior.",
+      "core_criticism_ta": "நிர்வாகத்தின் இரட்டை நிலைப்பாடுகள் மற்றும் தவெகவினர் மீதான முறைகேடு புகார்கள் குறித்து கண்டனம்.",
+      "rebuttal_or_defense_en": "Ruling party spokespersons and ministers rejected allegations as politically motivated distractions.",
+      "rebuttal_or_defense_ta": "எதிர்க்கட்சிகளின் குற்றச்சாட்டுகள் அரசியல் காழ்ப்புணர்ச்சியால் தூண்டப்பட்டவை என ஆளும் தரப்பு மறுப்பு தெரிவித்துள்ளது.",
+      "political_significance": "Sets the narrative for upcoming electoral alignments and public perception on administrative competence.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Political Debate & Controversy Visuals"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Effigy politics, alliance friction, and governance reviews",
+      "topic_ta": "உருவ பொம்மை அரசியல் மற்றும் கூட்டணி உரசல் விவாதங்கள்",
+      "panelists_or_parties": [
+        "DMK Representatives",
+        "AIADMK Representatives",
+        "TVK Spokespersons",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Heated exchanges regarding recent protests, effigy burning incidents, and administrative policies.",
+      "clash_summary_ta": "சமீபத்திய போராட்டங்கள், உருவ பொம்மை எரிப்பு சம்பவங்கள் மற்றும் ஆளுமை குறித்த விவாதத்தில் காரசார வாதங்கள்.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Global Medical Tech Investor",
+      "sector": "Medical Equipment Manufacturing",
+      "investment_amount_inr": "₹820+ Crore",
+      "jobs_created": "High-tech manufacturing jobs",
+      "location_district": "Oragadam, Near Chennai",
+      "status": "MoU Signed",
+      "details_en": "Signing of MoU in the presence of state leadership for establishing a state-of-the-art medical equipment manufacturing plant.",
+      "details_ta": "முதலமைச்சர் முன்னிலையில் ஒரகடத்தில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "Oragadam Medical Equipment Plant MoU Signing"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "AIADMK",
+      "topic_en": "Madras High Court permits AIADMK General Council meeting on Dec 27",
+      "topic_ta": "டிசம்பர் 27-ல் அதிமுக பொதுக்குழு கூட்டத்திற்கு ஐகோர்ட் அனுமதி",
+      "analysis_en": "Clears legal hurdles for internal party leadership consolidation ahead of statewide campaigns.",
+      "analysis_ta": "கட்சி உள் விவகாரங்கள் மற்றும் எதிர்கால தேர்தல் வியூகங்களுக்கான பொதுக்குழு கூட்டத்திற்கு வழிவகை ஏற்பட்டுள்ளது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "AIADMK Legal Proceedings"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Industrial Corridor Expansion & Environmental Compliance Orders",
+      "title_ta": "தொழில்துறை தாழ்வாரம் விரிவாக்கம் மற்றும் சுற்றுச்சூழல் வழிகாட்டுதல்கள்",
+      "impact_en": "Strict adherence mandated for industrial units following Supreme Court environmental directives and effluent treatment oversight.",
+      "impact_ta": "உச்ச நீதிமன்ற உத்தரவுகளின்படி, தொழிற்சாலைகளில் சுற்றுச்சூழல் விதிமுறைகள் மற்றும் கழிவுநீர் சுத்திகரிப்பு முறைகள் தீவிரமாக கண்காணிக்கப்படுகின்றன."
+    }
+  ],
+  "raw_sources_count": 223,
+  "tier_distribution": {
+    "1": 29,
+    "2": 60,
+    "3": 9,
+    "4": 24,
+    "5": 93
+  },
+  "generated_at": "2026-12-19T08:21:04.445765"
+}
