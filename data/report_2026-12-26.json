@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-26",
+  "executive_tldr_en": [
+    "State administration records major industrial investments, including an ₹820 crore medical device manufacturing plant by US-based Intuitive in Oragadam.",
+    "Intense political sparring continues between ruling and opposition parties over law and order issues, specifically following high-profile crimes in Coimbatore and Nagercoil.",
+    "Ministers and political high-commands clash over governance performance, drought management in southern districts like Thoothukudi, and recent statements on social welfare and ideology.",
+    "Media outlets and prime-time debates extensively cover administrative bottlenecks, opposition criticisms, and shifting coalition alignments."
+  ],
+  "executive_tldr_ta": [
+    "ஒரகடத்தில் அமெரிக்காவின் இன்டியூட்டிவ் நிறுவனத்தின் ரூ.820 கோடி மருத்துவ உபகரண ஆலை உட்பட முக்கிய முதலீடுகள் ஈர்க்கப்பட்டுள்ளன.",
+    "கோவை மற்றும் நாகர்கோவில் சம்பவங்களைத் தொடர்ந்து சட்டம்-ஒழுங்கு விவகாரங்கள் தொடர்பாக ஆளுங்கட்சி மற்றும் எதிர்க்கட்சிகளுக்கு இடையே மோதல் தீவிரமடைந்துள்ளது.",
+    "தூத்துக்குடி வறட்சிப் பகுதி விவகாரம், நிர்வாகத் திறமை மற்றும் சித்தாந்த விவாதங்கள் குறித்து அமைச்சர்கள் மற்றும் தலைவர்கள் தரப்பில் காரசாரமான கருத்துப் பரிமாற்றங்கள் நடந்துள்ளன.",
+    "நிர்வாகத் துறை முடக்கம், எதிர்க்கட்சிகளின் குற்றச்சாட்டுகள் மற்றும் அரசியல் கூட்டணிகள் குறித்த விவாதங்களை ஊடகங்கள் தீவிரமாக ஒளிபரப்பி வருகின்றன."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Assembly Ruckus and Floor Test Debates",
+      "issue_ta": "சட்டமன்ற அமளி மற்றும் பெரும்பான்மை நிரூபணம் தொடர்பான விவாதங்கள்",
+      "trigger_context": "Discussions surrounding government policy decisions and opposition protests inside the House.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "TVK"
+      ],
+      "key_speakers": [
+        "CM Vijay",
+        "Opposition Leaders"
+      ],
+      "opposition_stance_en": "Demanding immediate answers on deteriorating law and order and economic pressures.",
+      "government_reply_en": "Defending state policies and highlighting massive industrial investments and robust administrative measures.",
+      "outcome_en": "Speaker intervened / Protests and Sloganeering",
+      "details_ta": "சட்டமன்றத்தில் எதிர்க்கட்சி உறுப்பினர்களின் அமளி மற்றும் சபாநாயகர் இருக்கையை முற்றுகையிட்ட நிகழ்வுகள் குறித்தும், முதல்வர் விஜய் அவையில் ஆற்றிய உரைகள் குறித்தும் விவாதிக்கப்பட்டது.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://img.youtube.com/vi/CBMiVEFVX3l/hqdefault.jpg",
+        "caption": "TN Assembly Ruckus and Opposition Protests"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "Kanimozhi",
+      "party": "DMK",
+      "statement_headline_en": "Thoothukudi declared drought-affected district and relief demands",
+      "statement_headline_ta": "தூத்துக்குடி வறட்சி மாவட்டமாக அறிவிப்பு மற்றும் நிவாரண கோரிக்கைகள்",
+      "core_message_en": "Expressed deep anguish over the agrarian crisis and dry conditions prevailing in Thoothukudi district, urging swift government intervention.",
+      "core_message_ta": "தூத்துக்குடி மாவட்டம் வறட்சி மாவட்டமாக மாறியுள்ள நிலை குறித்து வேதனை தெரிவித்து விரைவான நிவாரணப் பணிகளை அரசு மேற்கொள்ள வலியுறுத்தல்.",
+      "target_party_or_issue": "Agricultural distress in southern districts",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK official statement regarding Thoothukudi drought"
+      }
+    },
+    {
+      "leader_name": "K. Annamalai",
+      "party": "BJP",
+      "statement_headline_en": "Condemnation of outsourcing welfare schemes to private entities",
+      "statement_headline_ta": "அண்ணன் சீர் திட்டம்: அரசு நிறுவனங்களைப் புறக்கணித்து தனியாருக்கு ஒப்பந்தம் - அண்ணாமலை கண்டனம்",
+      "core_message_en": "Criticized the sidelining of state-run public sector undertakings in favor of private contracts under welfare initiatives.",
+      "core_message_ta": "அரசு நிறுவனங்களை ஓரம் கட்டிவிட்டு தனியாருக்கு ஒப்பந்தங்கள் வழங்குவதை வன்மையாகக் கண்டிப்பதாகத் தெரிவித்தார்.",
+      "target_party_or_issue": "Government public procurement policies",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bharatiya_Janata_Party_logo.svg/320px-Bharatiya_Janata_Party_logo.svg.png",
+        "caption": "BJP official statement on public sector contracts"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "Udhayanidhi Stalin",
+      "targeted_leader_or_party": "TVK Administration",
+      "core_criticism_en": "Criticized the ruling dispensation's failures and handling of administrative responsibilities during a public event.",
+      "core_criticism_ta": "கிறிஸ்துமஸ் விழா மேடையில் தவெக அரசின் தோல்விகள் மற்றும் செயல்பாடின்மை குறித்து கடுமையாக விமர்சனம் செய்தார்.",
+      "rebuttal_or_defense_en": "Countered by ministers highlighting aggressive investment drives and targeting opposition figures for empty rhetoric.",
+      "rebuttal_or_defense_ta": "தவெக தரப்பில் அமைச்சர்கள் மற்றும் நிர்வாகிகள் இதற்கு பதிலடி கொடுத்து எதிர்க்கட்சிகளின் பொய்களை அம்பலப்படுத்தினர்.",
+      "political_significance": "Escalating political rivalry between DMK and emerging political forces.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "Udhayanidhi Stalin speaking at public event"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Water scarcity management and administrative preparedness",
+      "topic_ta": "தண்ணீர் தட்டுப்பாடு.. வறட்சியை எப்படி சமாளிக்கிறது அரசு?",
+      "panelists_or_parties": [
+        "DMK Reps",
+        "TVK Reps",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Heated debate on how the administration is tackling drought conditions and water management across southern districts.",
+      "clash_summary_ta": "வறட்சி நிலவும் மாவட்டங்களில் குடிநீர் மற்றும் விவசாயத் தேவைகளைச் சமாளிக்க அரசு எடுத்துவரும் நடவடிக்கைகள் குறித்து விவாதிக்கப்பட்டது.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Intuitive Surgical (USA)",
+      "sector": "Medical Devices",
+      "investment_amount_inr": "₹820 Crore",
+      "jobs_created": "Projected high-tech employment",
+      "location_district": "Oragadam SIPCOT Park, Kancheepuram",
+      "status": "MoU Signed",
+      "details_en": "Establishment of a state-of-the-art medical equipment manufacturing plant in the SIPCOT industrial park near Chennai in the presence of state leadership.",
+      "details_ta": "அமெரிக்காவைச் சேர்ந்த இன்டியூட்டிவ் நிறுவனம் ஒரகடம் சிப்காட் பூங்காவில் ரூ.820 கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MoU signing ceremony for Intuitive medical plant"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "TVK & Opposition Parties",
+      "topic_en": "Organizational appointments and political maneuvering",
+      "topic_ta": "அரசியல் நகர்வுகள் மற்றும் கட்சி அமைப்புப் பணிகள்",
+      "analysis_en": "Parties across the spectrum are ramping up field-level organizational structures and addressing regional grievances ahead of upcoming electoral battles.",
+      "analysis_ta": "வரவிருக்கும் தேர்தல்களைக் கருத்தில் கொண்டு அனைத்துக் கட்சிகளும் தங்கள் அமைப்பு ரீதியான பலத்தை அதிகரிக்கவும், களப் பிரச்சினைகளைக் க হাতেெடுக்கவும் தீவிரமாகச் செயல்பட்டு வருகின்றன.",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Political party symbol and flag representation"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Industrial Promotion and SIPCOT Expansion Orders",
+      "title_ta": "தொழில் மேம்பாடு மற்றும் சிப்காட் விரிவாக்க அரசாணைகள்",
+      "impact_en": "Streamlining land allotment and fast-tracking global investor MoUs to boost state manufacturing output.",
+      "impact_ta": "தொழில் முதலீடுகளை ஈர்ப்பதற்கான நில ஒதுக்கீடு மற்றும் விரைவான ஒப்புதல் அளிக்கும் நடைமுறைகள் எளிமையாக்கப்பட்டுள்ளன."
+    }
+  ],
+  "raw_sources_count": 221,
+  "tier_distribution": {
+    "1": 30,
+    "2": 60,
+    "3": 8,
+    "4": 24,
+    "5": 91
+  },
+  "generated_at": "2026-12-26T08:55:24.070439"
+}
