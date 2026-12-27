@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-27",
+  "executive_tldr_en": [
+    "Major industrial investments signed including Intuitive's ₹820 Crore medical device manufacturing facility in Oragadam and Vikram Solar's ₹15,037 Crore plant in Nellai under government presence.",
+    "Intense political sparring continues online and offline between DMK leadership and opposition parties (TVK, BJP) over law and order incidents and governance policies.",
+    "State Cabinet and finance department face intense pressure regarding Pongal gift distribution logistics and cash component demands.",
+    "Digital investigative reports and prime-time debates focus heavily on alliance strategies, administrative appointments, and regional political dynamics heading into upcoming electoral cycles."
+  ],
+  "executive_tldr_ta": [
+    "ஒரகடத்தில் ரூ.820 கோடியில் இன்டியூட்டிவ் மருத்துவ உபகரண ஆலை மற்றும் நெல்லையில் ரூ.15,037 கோடியில் விக்ரம் சோலார் ஆலைக்கான புரிந்துணர்வு ஒப்பந்தங்கள் கையெழுத்தாகியுள்ளன.",
+    "சட்டம் ஒழுங்கு பிரச்சினைகள் மற்றும் அரசின் கொள்கைகள் குறித்து திமுக மற்றும் எதிர்க்கட்சிகளான தவெக, பாஜக இடையே கடுமையான அரசியல் வாதப் பிரதிவாதங்கள் வெடித்துள்ளன.",
+    "பொங்கல் பரிசுத் தொகுப்பில் ரொக்கப் பணம் வழங்குவது குறித்து நிதித்துறை மீது அமைச்சகங்கள் மற்றும் அரசியல் தரப்பிலிருந்து அழுத்தம் அதிகரிக்கப்பட்டுள்ளது.",
+    "வரவிருக்கும் தேர்தல் களங்களைக் கருத்தில் கொண்டு கூட்டணிக் கணக்குகள், நிர்வாக மாற்றங்கள் மற்றும் முக்கிய அரசியல் நகர்வுகள் குறித்து ஊடக விவாதங்களும் புலனாய்வுச் செய்திகளும் தீவிரமடைந்துள்ளன."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Assembly Floor Disruptions and Slogan Shouting Over Administrative Issues",
+      "issue_ta": "சட்டமன்றத்தில் எதிர்க்கட்சி அமளி மற்றும் கோஷங்கள்",
+      "trigger_context": "Opposition legislators raised sharp procedural objections and surrounded the Speaker's chair, triggering heavy floor tension.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "TVK"
+      ],
+      "key_speakers": [
+        "Speaker",
+        "Opposition Floor Leaders"
+      ],
+      "opposition_stance_en": "Demanded immediate attention to pressing public grievances and criticized government handling of legislative business.",
+      "government_reply_en": "Treasury benches defended the administration's legislative agenda and maintained that all issues would be addressed through proper parliamentary debate.",
+      "outcome_en": "Speaker intervened / House proceedings managed amidst intense slogan shouting",
+      "details_ta": "சட்டமன்றக் கூட்டத்தொடரின் போது பல்வேறு முக்கியப் பிரச்சினைகளை எழுப்பி எதிர்க்கட்சி உறுப்பினர்கள் சபாநாயகர் இருக்கையைச் சூழ்ந்து கோஷமிட்டதால் காரசாரமான சூழல் நிலவியது.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "T.N Assembly Ruckus and Floor Protests"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "Kanimozhi / DMK High Command",
+      "party": "DMK",
+      "statement_headline_en": "Expression of Deep Anguish Over Crop Failures and Drought Conditions in Southern Districts",
+      "statement_headline_ta": "தூத்துக்குடி வறட்சி மற்றும் விவசாயிகளின் துயரம் குறித்து திமுக தலைமைக் கண்டனம்",
+      "core_message_en": "Highlighted severe distress among farmers due to withered crops and drought conditions in districts like Thoothukudi, demanding immediate relief measures.",
+      "core_message_ta": "தூத்துக்குடி உள்ளிட்ட மாவட்டங்களில் பயிர்கள் கருகியதால் விவசாயிகள் படும் துயரங்களையும், வறட்சிச் சூழலையும் சுட்டிக்காட்டி உடனடியாக நிவாரணம் வழங்க வலியுறுத்தல்.",
+      "target_party_or_issue": "Agricultural distress and drought relief",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK Official Statement Banner"
+      }
+    },
+    {
+      "leader_name": "K. Annamalai",
+      "party": "BJP",
+      "statement_headline_en": "Criticism of Bypassing Public Sector Enterprises in Favor of Private Contracts",
+      "statement_headline_ta": "அரசு நிறுவனத்தைப் புறக்கணித்து தனியாருக்கு ஒப்பந்தம் வழங்குவதற்கு அண்ணாமலை கண்டனம்",
+      "core_message_en": "Condemned the state government's decision to bypass established public sector agencies in favor of private contractors for key welfare distribution schemes.",
+      "core_message_ta": "அரசு நலத்திட்டப் பணிகளை நிறைவேற்றுவதில் பொதுத்துறை நிறுவனங்களைப் புறக்கணித்துவிட்டு தனியார் நிறுவனங்களுக்கு ஒப்பந்தங்கள் வழங்குவதைக் கண்டித்து அறிக்கை.",
+      "target_party_or_issue": "Government procurement and contracting transparency",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Bharatiya_Janata_Party_logo.svg/320px-Bharatiya_Janata_Party_logo.svg.png",
+        "caption": "BJP Official Statement"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "DMK IT Wing / Ministers on X",
+      "targeted_leader_or_party": "TVK / Leadership",
+      "core_criticism_en": "Targeted the opposition party's governance claims and law and order handling following recent tragic criminal incidents.",
+      "core_criticism_ta": "சமூக வலைதளங்களில் சட்டம் ஒழுங்கு விவகாரங்களை முன்னிறுத்தி தவெக மற்றும் புதிய கட்சிகளின் நிர்வாகத் திறமையின்மை குறித்து கடுமையான விமர்சனங்கள் முன்வைக்கப்பட்டன.",
+      "rebuttal_or_defense_en": "Opposition supporters and party spokespersons counter-attacked by highlighting alleged administrative failures and unmet promises of the ruling dispensation.",
+      "rebuttal_or_defense_ta": "எதிர்தரப்பினர் ஆளுங்கட்சியின் தேர்தல் வாக்குறுதிகள் மற்றும் நிர்வாகச் சீர்கேடுகளைச் சுட்டிக்காட்டி பதிலடி கொடுத்தனர்.",
+      "political_significance": "Intensifying political friction between the ruling party and emerging political formations ahead of state elections.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Political Social Media Clash"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Infrastructure durability, project delays, and political accountability across party lines",
+      "topic_ta": "பாலங்கள் மற்றும் கட்டமைப்புப் பணிகள் விவகாரம் - தலைவர்களின் காரசார விவாதம்",
+      "panelists_or_parties": [
+        "DMK Representatives",
+        "TVK Representatives",
+        "Political Analysts"
+      ],
+      "clash_summary_en": "Panelists debated structural safety standards, government oversight, and opposition allegations regarding infrastructure execution timelines.",
+      "clash_summary_ta": "அரசுத் திட்டங்களின் தரம், உள்கட்டமைப்புச் சீர்கேடுகள் மற்றும் எதிர்க்கட்சிகளின் குற்றச்சாட்டுகள் குறித்து விவாத மேடையில் அனல் பறக்கும் வாதங்கள் நடைபெற்றன.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    },
+    {
+      "show_name": "Nerkonda Paarvai",
+      "channel": "Puthiyathalaimurai TV",
+      "topic_en": "Inter-party friction, alliance dynamics, and political positioning of emerging forces",
+      "topic_ta": "கூட்டணிக் கணக்குகளும் அரசியல் நகர்வுகளும் - புதிய தலைமுறை விவாதம்",
+      "panelists_or_parties": [
+        "Congress",
+        "DMK",
+        "AIADMK",
+        "Independent Analysts"
+      ],
+      "clash_summary_en": "Discussions centered on seat-sharing precedents, historical party stances, and the evolving multi-cornered electoral landscape in Tamil Nadu.",
+      "clash_summary_ta": "தமிழக அரசியல் களம் மற்றும் கூட்டணிக் கட்சிகளுக்கிடையிலான தொகுதிப் பங்கீடு மற்றும் வரலாற்று ரீதியான நிலைப்பாடுகள் குறித்து விவாதிக்கப்பட்டது.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Intuitive (US-based Medical Technology Firm)",
+      "sector": "Medical Equipment Manufacturing",
+      "investment_amount_inr": "₹820 Crore",
+      "jobs_created": "High-tech manufacturing employment",
+      "location_district": "Oragadam SIPCOT Industrial Park, Kancheepuram",
+      "status": "MoU Signed",
+      "details_en": "Establishment of a state-of-the-art medical equipment and robotic-assisted surgical systems manufacturing facility.",
+      "details_ta": "ஒரகடம் சிப்காட் பூங்காவில் அமெரிக்காவைச் சேர்ந்த இன்டியூட்டிவ் நிறுவனம் ரூ.820 கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MoU Signing Ceremony for Medical Device Facility"
+      }
+    },
+    {
+      "company_or_investor": "Vikram Solar Group",
+      "sector": "Renewable Energy / Solar Manufacturing",
+      "investment_amount_inr": "₹15,037 Crore",
+      "jobs_created": "Large-scale green energy jobs",
+      "location_district": "Tirunelveli (Nellai)",
+      "status": "MoU Signed",
+      "details_en": "Setting up a massive solar PV module manufacturing facility to boost Tamil Nadu's renewable energy infrastructure.",
+      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் அதிநவீன சோலார் உற்பத்தி ஆலை அமைப்பதற்கான புரிந்துணர்வு ஒப்பந்தம் விக்ரம் சோலார் குழுமத்துடன் மேற்கொள்ளப்பட்டது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Vikram Solar Project MoU Signing"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "DMK & Alliance Partners",
+      "topic_en": "Administrative reviews and preparations for festival welfare distributions",
+      "topic_ta": "பொங்கல் பரிசுத் தொகுப்பு மற்றும் நிதி ஒதுக்கீடு குறித்த ஆலோசனைகள்",
+      "analysis_en": "Government departments face intense lobbying and ministerial pressure regarding the cash component of the Pongal gift hamper to ensure maximum public outreach ahead of elections.",
+      "analysis_ta": "பொங்கல் பரிசில் ரொக்கப் பணம் வழங்குவது குறித்து நிதித்துறை மீது அமைச்சகங்கள் மற்றும் அரசியல் தரப்பிலிருந்து கோரிக்கைகளும் அழுத்தங்களும் அதிகரித்து வருகின்றன.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "State Secretariat Governance Review"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Industrial Promotion and SIPCOT Land Allotment Orders",
+      "title_ta": "தொழில் மேம்பாடு மற்றும் சிப்காட் நில ஒதுக்கீட்டு அரசாணைகள்",
+      "impact_en": "Streamlines land acquisition and fast-tracks clearance processes for incoming multinational and domestic industrial investments.",
+      "impact_ta": "புதிய முதலீடுகளுக்கான நில ஒதுக்கீடு மற்றும் ஒப்புதல் வழங்கும் நடைமுறைகளை விரைவுபடுத்துவதற்கான அரசாணைகள் வெளியிடப்பட்டுள்ளன."
+    }
+  ],
+  "raw_sources_count": 213,
+  "tier_distribution": {
+    "1": 30,
+    "2": 60,
+    "3": 10,
+    "4": 24,
+    "5": 81
+  },
+  "generated_at": "2026-12-27T18:21:09.928902"
+}
