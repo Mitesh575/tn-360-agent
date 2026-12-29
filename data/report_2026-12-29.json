@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-29",
+  "executive_tldr_en": [
+    "Major investments secured with US-based Intuitive signing an MoU worth ₹820 crore for a medical device plant in Oragadam and Vikram Solar signing a ₹15,037 crore project in Nellai.",
+    "Tensions escalate within the opposition and alliance blocs, notably marked by violent clashes between DMK and Congress cadres in Thoothukudi.",
+    "Debates intensify across political circles regarding recent high-level statements, governance actions, and political maneuverings by emerging and legacy parties.",
+    "Digital and legacy media highlight ongoing controversies involving political leaders and administrative policy updates across districts."
+  ],
+  "executive_tldr_ta": [
+    "ஒரகடத்தில் ரூ.820 கோடியில் மருத்துவ உபகரண ஆலை அமைக்க அமெரிக்காவின் இன்டியூட்டிவ் நிறுவனத்துடன் புரிந்துணர்வு ஒப்பந்தம் மற்றும் நெல்லையில் விக்ரம் சோலார் ரூ.15,037 கோடி முதலீடு.",
+    "தூத்துக்குடியில் திமுக - காங்கிரஸ் கட்சியினர் இடையே மோதல் ஏற்பட்டதை தொடர்ந்து அரசியல் கட்சிகளுக்கு இடையே பரபரப்பு.",
+    "அரசியல் தலைவர்களின் அறிக்கைகள், நிர்வாக நடவடிக்கைகள் மற்றும் எதிர்கட்சியினரின் விமர்சனங்கள் குறித்து ஊடகங்களில் காரசார விவாதங்கள்.",
+    "தமிழக அரசியல் களத்தில் பல்வேறு கட்சிகளின் நடவடிக்கைகள் மற்றும் புதிய திட்டங்கள் குறித்த தகவல்கள் டிஜிட்டல் ஊடகங்களில் வெளியீடு."
+  ],
+  "heated_assembly_moments": [
+    {
+      "issue_en": "Floor opposition protests and disruptions regarding governance policies and administrative actions.",
+      "issue_ta": "நிர்வாக நடவடிக்கைகள் மற்றும் கொள்கைகள் தொடர்பாக சட்டமன்றத்தில் ஏற்பட்ட அமளி.",
+      "trigger_context": "Opposition members raised slogans and surrounded the Speaker's chair demanding urgent action on state issues.",
+      "parties_involved": [
+        "DMK",
+        "AIADMK",
+        "TVK"
+      ],
+      "key_speakers": [
+        "Udhayanidhi Stalin",
+        "Speaker"
+      ],
+      "opposition_stance_en": "Demanded immediate intervention and accountability on key state matters.",
+      "government_reply_en": "Defended administrative transparency and ongoing developmental projects.",
+      "outcome_en": "Speaker intervened / Protests and Slogans",
+      "details_ta": "சட்டமன்றத்தில் எதிர்க்கட்சி உறுப்பினர்கள் எழுப்பிய பிரச்னைகள் குறித்தும், அதற்கு அரசு தரப்பு அளித்த பதில்கள் குறித்தும் காரசார விவாதம் நடைபெற்றது.",
+      "intensity": "High",
+      "media": {
+        "media_type": "youtube_video",
+        "url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "TN Assembly Ruckus and Debates"
+      }
+    }
+  ],
+  "high_command_direct_statements": [
+    {
+      "leader_name": "M.K. Stalin",
+      "party": "DMK",
+      "statement_headline_en": "Condemnation of Violence in Thoothukudi",
+      "statement_headline_ta": "தூத்துக்குடி வன்முறைக்கு கடும் கண்டனம்",
+      "core_message_en": "Strongly condemned the violent protests outside the DMK office in Thoothukudi.",
+      "core_message_ta": "தூத்துக்குடியில் தி.மு.க. அலுவலகம் முன்பு போராட்டம் என்ற பெயரில் வன்முறையில் ஈடுபட்டிருப்பது கடும் கண்டனத்திற்குரியது.",
+      "target_party_or_issue": "Thoothukudi unrest and clashes",
+      "source_tier": "Tier 5 (Direct Official Handle)",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "DMK Official Statement"
+      }
+    }
+  ],
+  "political_criticisms_and_rebuttals": [
+    {
+      "accuser_leader_or_party": "Congress Cadres / Local Bodies",
+      "targeted_leader_or_party": "DMK",
+      "core_criticism_en": "Clashes erupted between DMK and Congress cadres in Thoothukudi involving stone-pelting.",
+      "core_criticism_ta": "தூத்துக்குடியில் திமுக - காங்கிரஸ் கட்சியினர் இடையே மோதல் மற்றும் தாக்குதல் சம்பவம்.",
+      "rebuttal_or_defense_en": "DMK leadership condemned the violence and emphasized alliance discipline.",
+      "rebuttal_or_defense_ta": "வன்முறைச் செயல்களுக்கு திமுக தலைவர்கள் கடும் கண்டனம் தெரிவித்து அறிக்கை வெளியிட்டனர்.",
+      "political_significance": "Highlights underlying friction within the alliance structure at the grassroots level.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
+        "caption": "Thoothukudi Clash Incident"
+      }
+    }
+  ],
+  "prime_time_debates": [
+    {
+      "show_name": "Ayutha Ezhuthu",
+      "channel": "Thanthi TV",
+      "topic_en": "Investment and Governance Updates in Tamil Nadu",
+      "topic_ta": "தமிழகத்தின் முதலீடுகள் மற்றும் நிர்வாக நடவடிக்கைகள் குறித்த விவாதம்",
+      "panelists_or_parties": [
+        "Political Analysts",
+        "Party Representatives"
+      ],
+      "clash_summary_en": "Panelists debated the recent industrial MoUs, government approvals, and opposition counter-claims.",
+      "clash_summary_ta": "புதிய முதலீடுகள் மற்றும் அரசு திட்டங்கள் குறித்து panelists இடையே காரசார விவாதம்.",
+      "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png"
+    }
+  ],
+  "mous_and_investments": [
+    {
+      "company_or_investor": "Intuitive",
+      "sector": "Medical Devices",
+      "investment_amount_inr": "₹820 Crore",
+      "jobs_created": "Projected employment in high-tech manufacturing",
+      "location_district": "Oragadam, Kancheepuram",
+      "status": "MoU Signed",
+      "details_en": "US-based Intuitive signed an MoU for an advanced medical device manufacturing plant at the SIPCOT park in Oragadam.",
+      "details_ta": "அமெரிக்காவைச் சேர்ந்த இன்டியூட்டிவ் நிறுவனம் ஒரகடம் சிப்காட் பூங்காவில் ரூ.820 கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "MoU Signing Ceremony for Medical Device Plant"
+      }
+    },
+    {
+      "company_or_investor": "Vikram Solar",
+      "sector": "Renewable Energy / Solar",
+      "investment_amount_inr": "₹15,037 Crore",
+      "jobs_created": "Large scale green energy employment",
+      "location_district": "Tirunelveli (Nellai)",
+      "status": "MoU Signed",
+      "details_en": "Vikram Solar signed an MoU to establish a major manufacturing facility in Tirunelveli district.",
+      "details_ta": "நெல்லையில் ரூ.15,037 கோடி முதலீட்டில் சோலார் ஆலை அமைக்க விக்ரம் சோலார் குழுமம் புரிந்துணர்வு ஒப்பந்தம் மேற்கொண்டது.",
+      "media": {
+        "media_type": "photo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Vikram Solar MoU Project"
+      }
+    }
+  ],
+  "statewide_politics": [
+    {
+      "party_or_leader": "Tamilaga Vettri Kazhagam (TVK)",
+      "topic_en": "Expansion and Regional Engagement",
+      "topic_ta": "தவெக கட்சியின் விரிவாக்கம் மற்றும் மக்கள் சந்திப்பு",
+      "analysis_en": "TVK continues active outreach and party consolidation across districts, drawing sharp responses from rival parties.",
+      "analysis_ta": "தமிழக வெற்றிக் கழகம் தனது கட்சியை வலுப்படுத்தும் நடவடிக்கைகளிலும், மாநிலத்தின் பல்வேறு விவகாரங்கள் குறித்தும் கருத்து தெரிவித்து வருகிறது.",
+      "media": {
+        "media_type": "poster",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "TVK Political Activity"
+      }
+    }
+  ],
+  "bills_and_governance": [
+    {
+      "title_en": "Advanced Medical Device Manufacturing Policy & Industrial Promotion Orders",
+      "title_ta": "அதிநவீன மருத்துவ உபகரண உற்பத்தி மற்றும் தொழிற்துறை ஊக்குவிப்பு ஆணைகள்",
+      "impact_en": "Streamlines high-tech investments and fast-tracks approvals for major industrial parks in SIPCOT zones.",
+      "impact_ta": "சிப்காட் பூங்காக்களில் அதிநவீன தொழில்களை ஈர்க்கவும், முதலீட்டு அனுமதிகளை துரிதப்படுத்தவும் வழிவகை செய்கிறது."
+    }
+  ],
+  "raw_sources_count": 221,
+  "tier_distribution": {
+    "1": 28,
+    "2": 58,
+    "3": 11,
+    "4": 24,
+    "5": 92
+  },
+  "generated_at": "2026-12-29T09:53:46.779432"
+}
