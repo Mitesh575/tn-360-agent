@@ -1,75 +1,73 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "executive_tldr_en": [
-    "Major industrial investments and MoUs secured in Tamil Nadu, including a ₹820 crore medical equipment manufacturing plant in Oragadam by Intuitive under Chief Minister Vijay's presence.",
-    "Intense political friction on social media and print legacy media regarding law and order, legislative assembly exchanges, and alliance tensions between DMK and Congress wings.",
-    "Debates persist over Christian reservation stances, social justice Supreme Court rulings, and regional boundary disputes involving neighboring states.",
-    "Media highlights ongoing digital investigative reports concerning political property controversies, administrative scrutiny, and upcoming electoral alignments."
+    "State industries witness major high-tech investments including a ₹820+ crore medical device manufacturing facility by Intuitive Surgical at SIPCOT Oragadam under CM Vijay's governance.",
+    "Intense political crossfire between DMK and TVK over law and order issues following allegations against local functionaries, alongside AIADMK criticism of government advisory appointments.",
+    "Debates intensify across prime-time broadcast media concerning upcoming electoral dynamics, assembly floor exchanges, and cross-border boundary remarks by neighboring politicians.",
+    "State government advances administrative preparations for Pongal celebrations with the appointment of specialized senior bureaucrats to oversee festivities."
   ],
   "executive_tldr_ta": [
-    "தமிழகத்தில் புதிய முதலீடுகள் மற்றும் புரிந்துணர்வு ஒப்பந்தங்கள் தீவிரமாகியுள்ளன; ஒரகடத்தில் ரூ.820 கோடியில் மருத்துவ உபகரண ஆலை அமைக்க முதல்வர் விஜய் முன்னிலையில் ஒப்பந்தம் கையெழுத்தானது.",
-    "சட்டம்-ஒழுங்கு, சட்டமன்ற விவாதங்கள் மற்றும் திமுக - காங்கிரஸ் இடையேயான கூட்டணிப் பூசல்கள் குறித்து சமூக வலைதளங்களிலும் அச்சு ஊடகங்களிலும் காரசாரமான விவாதங்கள் நடைபெற்று வருகின்றன.",
-    "கிறிஸ்தவர்கள் இட ஒதுக்கீடு, உச்ச நீதிமன்றத்தின் சமூகநீதித் தீர்ப்புகள் மற்றும் எல்லை தாண்டிய அரசியல் சர்ச்சைகள் குறித்து தீவிர விவாதங்கள் தொடர்கின்றன.",
-    "அரசியல் பிரமுகர்களின் சொத்து சர்ச்சைகள், நிர்வாகப் பரிசோதனைகள் மற்றும் தேர்தல் கூட்டணிகள் குறித்த டிஜிட்டல் புலனாய்வுச் செய்திகள் ஊடகங்களில் வெளியாகியுள்ளன."
+    "முதலமைச்சர் விஜய் முன்னிலையில் ஒரகடம் சிப்காட் பூங்காவில் ரூ.820+ கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலைக்கான புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+    "சட்டம் ஒழுங்கு விவகாரங்கள் மற்றும் தவெக நிர்வாகிகள் மீதான குற்றச்சாட்டுகள் குறித்து திமுக - தவெக இடையே நேரடி அரசியல் மோதல் வெடித்துள்ளது; மேலும் அரசு ஆலோசகர் நியமனங்களை இபிஎஸ் கடுமையாக விமர்சித்துள்ளார்.",
+    "வரவிருக்கும் தேர்தல் நிலவரங்கள், சட்டமன்ற விவாதங்கள் மற்றும் அயல் மாநில அரசியல்வாதிகளின் எல்லைக் கருத்துகள் குறித்து தொலைக்காட்சி ஊடகங்களில் காரசார விவாதங்கள் நடைபெற்று வருகின்றன.",
+    "பொங்கல் விழாவை சிறப்பாகக் கொண்டாட 36 மூத்த அரசு அதிகாரிகளை நியமித்து தமிழக அரசு அரசாணை வெளியிட்டுள்ளது."
   ],
   "heated_assembly_moments": [
     {
-      "issue_en": "Assembly floor ruckus and opposition protests regarding law and order and government administrative actions.",
-      "issue_ta": "சட்டம்-ஒழுங்கு மற்றும் அரசு நிர்வாக நடவடிக்கைகள் குறித்து சட்டமன்றத்தில் ஏற்பட்ட அமளி மற்றும் எதிர்ப்புகள்.",
-      "trigger_context": "Discussions surrounding recent security incidents, law enforcement efficacy, and policy implementation led to fierce exchanges.",
+      "issue_en": "Law & Order and Opposition Criticisms on Administrative Performance",
+      "issue_ta": "சட்டம் ஒழுங்கு மற்றும் நிர்வாக செயல்பாடுகள் குறித்த எதிர்க்கட்சிகளின் விமர்சனங்கள்",
+      "trigger_context": "Escalating war of words between ruling and opposition benches over state security and recent local incidents.",
       "parties_involved": [
         "DMK",
-        "AIADMK",
         "TVK"
       ],
       "key_speakers": [
         "Udhayanidhi Stalin",
-        "E.V. Velu",
-        "Speaker"
+        "Vijay"
       ],
-      "opposition_stance_en": "Opposition parties demanded immediate intervention on safety concerns, questioning the government's efficacy.",
-      "government_reply_en": "Treasury benches defended administrative steps, highlighting active developmental projects and prompt police actions.",
-      "outcome_en": "Speaker intervened / Protests and temporary disruptions",
-      "details_ta": "சட்டமன்றக் கூட்டத்தொடரில் சட்டம்-ஒழுங்கு மற்றும் பல்வேறு பிரச்சனைகள் குறித்து எதிர்க்கட்சிகள் எழுப்பிய கேள்டிகளுக்கு அமைச்சர்கள் பதிலளித்தனர். அவையில் அமளியும் கூச்சலும் நிலவியது.",
+      "opposition_stance_en": "Accused the ruling dispensation of declining law and order standards and governance lapses.",
+      "government_reply_en": "Defended government transparency, swift legal actions, and robust developmental initiatives.",
+      "outcome_en": "Speaker intervened / Heated exchanges recorded",
+      "details_ta": "சட்டமன்றத்தில் சட்டம் ஒழுங்கு மற்றும் நிர்வாகத்தின் வெளிப்படைத்தன்மை குறித்து திமுக மற்றும் தவெக உறுப்பினர்களிடையே காரசாரமான விவாதங்கள் நடைபெற்றன.",
       "intensity": "High",
       "media": {
         "media_type": "youtube_video",
-        "url": "https://www.youtube.com/watch?v=CBMiVEFVX3l",
-        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "TN Assembly Ruckus and Legislative Proceedings"
+        "url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
+        "caption": "Assembly debate highlights on governance and law & order"
       }
     }
   ],
   "high_command_direct_statements": [
     {
-      "leader_name": "M.K. Stalin",
-      "party": "DMK",
-      "statement_headline_en": "Condemnation of Verdict and Social Justice Defense",
-      "statement_headline_ta": "சமூகநீதிக்கு எதிரான தீர்ப்புக்குக் கண்டனம் மற்றும் மேல்முறையீட்டு அறிவிப்பு",
-      "core_message_en": "Stated that the recent rulings against reservation principles are a death blow to social justice and announced that DMK will file an immediate appeal.",
-      "core_message_ta": "இடஒதுக்கீடு உரிமைகளுக்கு எதிரான தீர்ப்பு சமூகநீதிக்குச் சாவுமணி அடிப்பது போன்றது என்றும், திமுக இதற்கு எதிராக மேல்முறையீடு செய்யும் என்றும் அறிவித்தார்.",
-      "target_party_or_issue": "Reservation rights and judicial rulings",
+      "leader_name": "Edappadi Palaniswami",
+      "party": "AIADMK",
+      "statement_headline_en": "EPS criticizes the appointment of government advisors and Pongal committee bureaucrats",
+      "statement_headline_ta": "அரசு ஆலோசகர்கள் நியமனம் மற்றும் பொங்கல் விழா அதிகாரிகளை கண்டித்து இபிஎஸ் அறிக்கை",
+      "core_message_en": "Questioned the delayed disclosure of advisor appointments and criticized administrative excess in festival planning.",
+      "core_message_ta": "ஆலோசகர் நியமனங்களை மறைத்ததையும், பொங்கல் விழாவுக்காக 36 அதிகாரிகளை நியமித்ததையும் கடுமையாக சாடினார்.",
+      "target_party_or_issue": "Ruling Government Governance & Transparency",
       "source_tier": "Tier 5 (Direct Official Handle)",
       "media": {
         "media_type": "photo",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "DMK Official Statement on Social Justice"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "AIADMK High Command Statement"
       }
     }
   ],
   "political_criticisms_and_rebuttals": [
     {
-      "accuser_leader_or_party": "Congress Local Cadres / Opposition",
-      "targeted_leader_or_party": "DMK",
-      "core_criticism_en": "Protests and friction erupting between alliance partners, pointing to unilateral decision-making.",
-      "core_criticism_ta": "கூட்டணிக் கட்சிகளிடையே ஏற்பட்டுள்ள மோதல்கள் மற்றும் ஒருபக்கச் செயல்பாடுகள் குறித்த விமர்சனங்கள்.",
-      "rebuttal_or_defense_en": "DMK leadership condemned violence during protests and reiterated adherence to alliance discipline.",
-      "rebuttal_or_defense_ta": "வன்முறைச் செயல்களுக்குக் கண்டனம் தெரிவித்த திமுக தலைமை, கூட்டணிக் கோட்பாடுகளை மீறுவோருக்கு எச்சரிக்கை விடுத்தது.",
-      "political_significance": "Highlights underlying strains within the state-level political alliances ahead of upcoming electoral cycles.",
+      "accuser_leader_or_party": "DMK Leadership / Ministers on X",
+      "targeted_leader_or_party": "TVK (Tamilaga Vettri Kazhagam)",
+      "core_criticism_en": "Alleged deteriorating law and order and criminal misconduct involving local functionaries in Theni.",
+      "core_criticism_ta": "தேனி விவகாரத்தில் தவெக நிர்வாகி மீது சுமத்தப்பட்ட பாலியல் குற்றச்சாட்டு மற்றும் சட்டம் ஒழுங்கு சீர்கேடு குறித்து கண்டனம்.",
+      "rebuttal_or_defense_en": "TVK circles maintain that political adversaries are orchestrating defamatory campaigns to curtail rising popularity.",
+      "rebuttal_or_defense_ta": "எதிர்க்கட்சிகள் அரசியல் காழ்ப்புணர்ச்சி காரணமாக அவதூறு பரப்புவதாக தவெக தரப்பு பதிலடி தந்துள்ளது.",
+      "political_significance": "Intensifying narrative warfare between the ruling administration and the principal emerging opposition force.",
       "media": {
         "media_type": "photo",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DMK_flag.svg/320px-DMK_flag.svg.png",
-        "caption": "Alliance Friction and Political Reactions"
+        "caption": "Political exchange on social media"
       }
     }
   ],
@@ -77,64 +75,66 @@
     {
       "show_name": "Ayutha Ezhuthu",
       "channel": "Thanthi TV",
-      "topic_en": "Cauvery Water Disputes & Legal Battles between Tamil Nadu and Karnataka",
-      "topic_ta": "காவிரி நீர்ப்பாசன வழக்கு மற்றும் தமிழக - கர்நாடக அரசு மோதல்",
+      "topic_en": "Upcoming by-elections and political realignments in Tamil Nadu",
+      "topic_ta": "விரைவில் வரவிருக்கும் இடைத்தேர்தல்கள் மற்றும் அரசியல் களம் குறித்து விவாதம்",
       "panelists_or_parties": [
-        "Political Analysts",
-        "Party Spokespersons"
+        "DMK",
+        "AIADMK",
+        "TVK Representatives",
+        "Political Analysts"
       ],
-      "clash_summary_en": "Intense debate over Supreme Court hearings, inter-state water sharing, and political posturing.",
-      "clash_summary_ta": "உச்ச நீதிமன்றத்தில் நடைபெற்று வரும் காவிரி வழக்கு மற்றும் இரு மாநில அரசுகளின் வாதங்கள் குறித்து காரசார விவாதம்.",
+      "clash_summary_en": "Panelists debated electoral strategies, governance delivery, and the impact of newer political parties on traditional vote banks.",
+      "clash_summary_ta": "வரவிருக்கும் இடைத்தேர்தல்களில் கட்சிகளின் பலம், தேர்தல் வியூகங்கள் மற்றும் புதிய கட்சிகளின் தாக்கம் குறித்து விவாதிக்கப்பட்டது.",
       "video_url": "https://www.youtube.com/watch?v=CBMiVkFVX3l",
-      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png"
+      "thumbnail_url": "https://img.youtube.com/vi/CBMiVkFVX3l/hqdefault.jpg"
     }
   ],
   "mous_and_investments": [
     {
-      "company_or_investor": "Intuitive",
-      "sector": "Medical Equipment Manufacturing",
-      "investment_amount_inr": "₹820 Crore",
-      "jobs_created": "Projected high-tech manufacturing jobs",
-      "location_district": "Oragadam, SIPCOT Park, Chengalpattu",
+      "company_or_investor": "Intuitive Surgical",
+      "sector": "Medical Devices Manufacturing",
+      "investment_amount_inr": "₹820+ Crore",
+      "jobs_created": "Projected high-tech employment",
+      "location_district": "SIPCOT Industrial Park, Oragadam, Kancheepuram",
       "status": "MoU Signed",
-      "details_en": "State-of-the-art medical equipment manufacturing plant signed in the presence of Chief Minister Vijay.",
-      "details_ta": "முதலமைச்சர் முன்னிலையில் ஒரகடத்தில் சிப்காட் பூங்காவில் ரூ.820 கோடி முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
+      "details_en": "Intuitive Surgical signed a landmark MoU in the presence of Chief Minister Vijay to establish a state-of-the-art medical equipment manufacturing facility at Oragadam.",
+      "details_ta": "முதலமைச்சர் விஜய் முன்னிலையில் ஒரகடத்தில் ரூ.820 கோடிக்கும் அதிகமான முதலீட்டில் அதிநவீன மருத்துவ உபகரணங்கள் உற்பத்தி ஆலை அமைக்க புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தானது.",
       "media": {
         "media_type": "photo",
         "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
-        "caption": "MoU Signing Ceremony for Medical Equipment Plant"
+        "caption": "MoU Signing Ceremony for Medical Device Facility"
       }
     }
   ],
   "statewide_politics": [
     {
-      "party_or_leader": "TVK (Tamilaga Vettri Kazhagam)",
-      "topic_en": "Expansion of Party Activities and Policy Stances",
-      "topic_ta": "தவெக கட்சியின் விரிவாக்கம் மற்றும் கொள்கைப் பிரகடனங்கள்",
-      "analysis_en": "TVK continues active positioning across digital and ground media, engaging in political counter-narratives against established parties.",
-      "analysis_ta": "மற்ற கட்சிகளுக்கு மாற்று சக்தியாக உருவெடுக்க முயலும் தவெக, பல்வேறு விவகாரங்கள் குறித்து தனது நிலைப்பாட்டை தீவிரமாக முன்வைத்து வருகிறது.",
+      "party_or_leader": "AIADMK & DMK",
+      "topic_en": "Administrative appointments for Pongal celebrations draw political scrutiny",
+      "topic_ta": "பொங்கல் விழா கொண்டாட்டங்களுக்கு அரசு அதிகாரிகளை நியமித்த விவகாரத்தில் அரசியல் கட்சிகளின் எதிர்ப்பு",
+      "analysis_en": "The appointment of 36 senior government officials for festival coordination has triggered sharp criticism from opposition leaders regarding fiscal prudence and administrative priorities.",
+      "analysis_ta": "பொங்கல் விழாவுக்காக 36 மூத்த அதிகாரிகளை நியமித்த அரசாணைக்கு எதிர்க்கட்சிகள் கண்டனம் தெரிவித்துள்ளன.",
       "media": {
         "media_type": "poster",
-        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tamilaga_Vettri_Kazhagam_Flag.png/320px-Tamilaga_Vettri_Kazhagam_Flag.png",
-        "caption": "TVK Political Activities Poster"
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TamilNadu_Logo.svg/320px-TamilNadu_Logo.svg.png",
+        "caption": "State Government Pongal Committee Notification"
       }
     }
   ],
   "bills_and_governance": [
     {
-      "title_en": "Social Welfare & Educational Institutional MoUs",
-      "title_ta": "சமூக நலன் மற்றும் கல்வி நிறுவன ஒப்பந்தங்கள்",
-      "impact_en": "Strengthening higher education collaboration and industrial skill development across Tamil Nadu districts.",
-      "impact_ta": "தமிழக மாணவர்களின் திறன் மேம்பாட்டுக்காகவும் உயர் கல்வித் தரத்தை உயர்த்தவும் பல்வேறு புரிந்துணர்வு ஒப்பந்தங்கள் செயல்படுத்தப்பட்டு வருகின்றன."
+      "title_en": "Government Order for Pongal Festival Coordination Committee",
+      "title_ta": "பொங்கல் விழா ஒருங்கிணைப்பு குழு நியமன அரசாணை",
+      "impact_en": "Deploys 36 senior administrative officers across districts to oversee State-sponsored Pongal cultural events and welfare distributions.",
+      "impact_ta": "மாநிலம் முழுவதும் பொங்கல் விழா ஏற்பாடுகள் மற்றும் நலத்திட்ட உதவிகளை கண்காணிக்க 36 மூத்த ஐ.ஏ.எஸ் / அரசு அதிகாரிகள் நியமிக்கப்பட்டுள்ளனர்."
     }
   ],
-  "raw_sources_count": 217,
+  "raw_sources_count": 223,
   "tier_distribution": {
-    "1": 26,
-    "2": 57,
-    "3": 12,
+    "1": 28,
+    "2": 60,
+    "3": 14,
     "4": 24,
-    "5": 90
+    "5": 89
   },
-  "generated_at": "2026-12-29T20:38:23.859272"
+  "generated_at": "2026-12-31T20:25:08.870357"
 }
